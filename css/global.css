@@ -1,0 +1,371 @@
+
+/* ========================================
+   IDENTIDAD VISUAL - ARES DARK
+======================================== */
+
+:root {
+    --fondo: #000000;
+    --superficie: #141814;
+    --verde: #84CC16;
+    --bronce: #C9A45C;
+    --texto: #E8EAE6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
+
+/* ========================================
+   LEMA COMPARTIDO
+======================================== */
+
+.lema {
+    color: var(--bronce);
+    font-size: 0.65rem;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 4px;
+    margin: 0 0 10px;
+    text-transform: uppercase;
+}
+
+/* ========================================
+   COMPONENTE MENU
+======================================== */
+
+menu-app {
+    display: block;
+    width: 100%;
+    background: linear-gradient(
+        110deg,
+        var(--fondo) 35%,
+        var(--superficie) 100%
+    );
+    border-bottom: 2px solid var(--verde);
+    box-shadow: 0 5px 25px #84cc1610;
+}
+
+menu-app > div {
+    display: grid;
+    grid-template-columns: 450px 1fr;
+    align-items: stretch;
+    gap: 40px;
+    padding: 20px 40px;
+}
+
+/* Logo */
+
+menu-app > div > div:first-child {
+    display: flex;
+    align-items: center;
+    padding-right: 30px;
+    border-right: 1px solid #c9a45c40;
+}
+
+menu-app .logo {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Parte derecha */
+
+menu-app > div > div:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 10px 0;
+    gap: 25px;
+}
+
+menu-app .lema {
+    text-align: right;
+}
+
+menu-app .nombre-usuario {
+    margin: 0;
+    color: var(--texto);
+    font-size: 1.7rem;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 1px;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+/* Navegador */
+
+menu-app nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+menu-app nav a {
+    position: relative;
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 12px 20px;
+    border-radius: 5px;
+    transition: 0.25s ease;
+}
+
+menu-app nav a:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--verde);
+    transition: 0.25s ease;
+}
+
+menu-app nav a:not(:last-child):hover {
+    color: var(--verde);
+    background-color: var(--superficie);
+}
+
+menu-app nav a:not(:last-child):hover::after {
+    left: 0;
+    width: 100%;
+}
+
+/* Cerrar sesión */
+
+menu-app nav a:last-child {
+    color: var(--bronce);
+    border: 1px solid var(--bronce);
+    background-color: var(--superficie);
+}
+
+menu-app nav a:last-child:hover {
+    color: var(--fondo);
+    background-color: var(--bronce);
+    box-shadow: 0 0 20px #c9a45c35;
+}
+
+/* ========================================
+   COMPONENTE FOOTER
+======================================== */
+
+footer-app {
+    display: block;
+    width: 100%;
+    background-color: var(--superficie);
+    border-top: 2px solid var(--verde);
+}
+
+footer-app > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 40px 20px;
+}
+
+/* Marca y lema */
+
+footer-app > div > div:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+footer-app .GYMTRACKER {
+    margin: 0 0 15px;
+    font-size: 2.5rem;
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+footer-app .GYMTRACKER span:first-child {
+    color: var(--texto);
+}
+
+footer-app .GYMTRACKER span:last-child {
+    color: var(--verde);
+}
+
+footer-app .lema {
+    margin: 0;
+    text-align: center;
+}
+
+/* Redes sociales */
+
+footer-app > div > div:nth-child(2) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+footer-app a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+    transition: 0.25s ease;
+}
+
+footer-app a img {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transition: 0.25s ease;
+}
+
+footer-app a:hover {
+    background-color: var(--verde);
+    transform: translateY(-4px);
+    box-shadow: 0 0 15px #84cc1635;
+}
+
+footer-app a:hover img {
+    filter: brightness(0);
+}
+
+/* Copyright */
+
+footer-app > div > div:last-child {
+    width: 100%;
+    border-top: 1px solid var(--bronce);
+    padding-top: 15px;
+    text-align: center;
+}
+
+footer-app > div > div:last-child p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--texto);
+    letter-spacing: 1px;
+}
+
+/* ========================================
+   RESPONSIVE GLOBAL
+======================================== */
+
+@media (max-width: 900px) {
+
+    menu-app > div {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    menu-app > div > div:first-child {
+        justify-content: center;
+        border-right: none;
+        padding: 0;
+    }
+
+    menu-app .logo {
+        max-width: 400px;
+    }
+
+    menu-app > div > div:last-child {
+        align-items: center;
+    }
+
+    menu-app .nombre-usuario {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    menu-app .lema {
+        text-align: center;
+    }
+
+    menu-app nav {
+        justify-content: center;
+    }
+
+    .lema {
+        font-size: 0.6rem;
+        letter-spacing: 2px;
+    }
+
+    footer-app > div {
+        padding: 25px 15px 15px;
+    }
+
+    footer-app .GYMTRACKER {
+        font-size: 2rem;
+    }
+}
+dialog {
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    background-color: var(--superficie);
+    color: var(--texto);
+    border: 1px solid var(--bronce);
+    border-top: 3px solid var(--verde);
+    border-radius: 10px;
+    text-align: center;
+}
+
+dialog::backdrop {
+    background-color: #000000b3;
+    backdrop-filter: blur(4px);
+}
+
+dialog p {
+    margin: 0 0 25px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+dialog button {
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+dialog button:first-of-type {
+    background-color: var(--verde);
+    color: var(--fondo);
+    border: 1px solid var(--verde);
+}
+
+dialog button:last-of-type {
+    background-color: transparent;
+    color: var(--bronce);
+    border: 1px solid var(--bronce);
+}
+
+dialog button:hover {
+    filter: brightness(1.2);
+}

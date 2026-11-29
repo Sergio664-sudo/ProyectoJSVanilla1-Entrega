@@ -1,0 +1,17 @@
+[
+    {
+        "nombre": "Instagram",
+        "url": "https://www.instagram.com/",
+        "imagen": "../imagenes/instagram.png"
+    },
+    {
+        "nombre": "Facebook",
+        "url": "https://www.facebook.com/",
+        "imagen": "../imagenes/facebook.png"
+    },
+    {
+        "nombre": "GitHub",
+        "url": "https://github.com/",
+        "imagen": "../imagenes/github.png"
+    }
+]

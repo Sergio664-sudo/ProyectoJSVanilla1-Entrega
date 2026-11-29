@@ -1,0 +1,362 @@
+[
+    {
+        "id_rutina": 1,
+        "id_usuario": 1,
+        "nombre": "Push Pull Legs",
+        "descripcion": "División de entrenamiento en empuje, tirón y piernas.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 6,
+        "imagen": "../imagenes/rutinas/rutina01.jpg"
+    },
+    {
+        "id_rutina": 2,
+        "id_usuario": 1,
+        "nombre": "Full Body",
+        "descripcion": "Entrenamiento de cuerpo completo en cada sesión.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina02.jpg"
+    },
+    {
+        "id_rutina": 3,
+        "id_usuario": 1,
+        "nombre": "Bro Split",
+        "descripcion": "Entrenamiento dividido por grupos musculares.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 5,
+        "imagen": "../imagenes/rutinas/rutina03.jpg"
+    },
+    {
+        "id_rutina": 4,
+        "id_usuario": 2,
+        "nombre": "Arnold Split",
+        "descripcion": "División en pecho y espalda, hombros y brazos, y piernas.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 6,
+        "imagen": "../imagenes/rutinas/rutina04.jpg"
+    },
+    {
+        "id_rutina": 5,
+        "id_usuario": 2,
+        "nombre": "Torso Pierna",
+        "descripcion": "Alternancia de sesiones de torso y tren inferior.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina05.jpg"
+    },
+    {
+        "id_rutina": 6,
+        "id_usuario": 2,
+        "nombre": "Fuerza 5x5",
+        "descripcion": "Entrenamiento de fuerza basado en movimientos compuestos.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina06.jpg"
+    },
+    {
+        "id_rutina": 7,
+        "id_usuario": 3,
+        "nombre": "Hipertrofia",
+        "descripcion": "Entrenamiento orientado al desarrollo muscular.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina07.jpg"
+    },
+    {
+        "id_rutina": 8,
+        "id_usuario": 3,
+        "nombre": "Full Body Inicial",
+        "descripcion": "Rutina de cuerpo completo para principiantes.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina08.jpg"
+    },
+    {
+        "id_rutina": 9,
+        "id_usuario": 3,
+        "nombre": "Empuje y Tirón",
+        "descripcion": "Alternancia de movimientos de empuje y tirón.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina09.jpg"
+    },
+    {
+        "id_rutina": 10,
+        "id_usuario": 4,
+        "nombre": "Especialización de Piernas",
+        "descripcion": "Entrenamiento con énfasis en el tren inferior.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina10.jpg"
+    },
+    {
+        "id_rutina": 11,
+        "id_usuario": 4,
+        "nombre": "Fuerza e Hipertrofia",
+        "descripcion": "Combinación de sesiones de fuerza y volumen.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 5,
+        "imagen": "../imagenes/rutinas/rutina01.jpg"
+    },
+    {
+        "id_rutina": 12,
+        "id_usuario": 4,
+        "nombre": "Circuito Funcional",
+        "descripcion": "Circuitos de ejercicios funcionales de cuerpo completo.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina02.jpg"
+    },
+    {
+        "id_rutina": 13,
+        "id_usuario": 5,
+        "nombre": "Torso Intensivo",
+        "descripcion": "Rutina con énfasis en el desarrollo del torso.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina03.jpg"
+    },
+    {
+        "id_rutina": 14,
+        "id_usuario": 5,
+        "nombre": "Calistenia Básica",
+        "descripcion": "Entrenamiento con el peso corporal.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina04.jpg"
+    },
+    {
+        "id_rutina": 15,
+        "id_usuario": 5,
+        "nombre": "Resistencia Muscular",
+        "descripcion": "Sesiones orientadas a mejorar la resistencia muscular.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina05.jpg"
+    },
+    {
+        "id_rutina": 16,
+        "id_usuario": 6,
+        "nombre": "Push Pull Legs Moderado",
+        "descripcion": "División de empuje, tirón y piernas en tres sesiones.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina06.jpg"
+    },
+    {
+        "id_rutina": 17,
+        "id_usuario": 6,
+        "nombre": "Glúteos y Piernas",
+        "descripcion": "Rutina con énfasis en glúteos y piernas.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina07.jpg"
+    },
+    {
+        "id_rutina": 18,
+        "id_usuario": 6,
+        "nombre": "Movilidad y Fuerza",
+        "descripcion": "Combinación de movilidad articular y ejercicios de fuerza.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina08.jpg"
+    },
+    {
+        "id_rutina": 19,
+        "id_usuario": 7,
+        "nombre": "Powerbuilding",
+        "descripcion": "Combinación de fuerza en básicos e hipertrofia.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina09.jpg"
+    },
+    {
+        "id_rutina": 20,
+        "id_usuario": 7,
+        "nombre": "Hipertrofia de Torso",
+        "descripcion": "Entrenamiento con prioridad en el tren superior.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina10.jpg"
+    },
+    {
+        "id_rutina": 21,
+        "id_usuario": 7,
+        "nombre": "Full Body con Mancuernas",
+        "descripcion": "Entrenamiento de cuerpo completo con mancuernas.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina01.jpg"
+    },
+    {
+        "id_rutina": 22,
+        "id_usuario": 8,
+        "nombre": "Fuerza Básica",
+        "descripcion": "Rutina centrada en los patrones básicos de movimiento.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina02.jpg"
+    },
+    {
+        "id_rutina": 23,
+        "id_usuario": 8,
+        "nombre": "Torso Pierna Avanzado",
+        "descripcion": "División de torso y piernas con mayor frecuencia.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina03.jpg"
+    },
+    {
+        "id_rutina": 24,
+        "id_usuario": 8,
+        "nombre": "Entrenamiento en Casa",
+        "descripcion": "Rutina con peso corporal y material básico.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina04.jpg"
+    },
+    {
+        "id_rutina": 25,
+        "id_usuario": 9,
+        "nombre": "Pecho y Espalda",
+        "descripcion": "División con prioridad en pecho y espalda.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina05.jpg"
+    },
+    {
+        "id_rutina": 26,
+        "id_usuario": 9,
+        "nombre": "Acondicionamiento General",
+        "descripcion": "Sesiones de fuerza y resistencia general.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina06.jpg"
+    },
+    {
+        "id_rutina": 27,
+        "id_usuario": 9,
+        "nombre": "Hipertrofia de Brazos",
+        "descripcion": "Rutina con trabajo adicional de bíceps y tríceps.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina07.jpg"
+    },
+    {
+        "id_rutina": 28,
+        "id_usuario": 10,
+        "nombre": "Fuerza de Tren Inferior",
+        "descripcion": "Entrenamiento con prioridad en sentadilla y bisagra de cadera.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina08.jpg"
+    },
+    {
+        "id_rutina": 29,
+        "id_usuario": 10,
+        "nombre": "Full Body Express",
+        "descripcion": "Sesiones breves de cuerpo completo.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina09.jpg"
+    },
+    {
+        "id_rutina": 30,
+        "id_usuario": 10,
+        "nombre": "Push Pull Legs Avanzado",
+        "descripcion": "División de empuje, tirón y piernas de alta frecuencia.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 6,
+        "imagen": "../imagenes/rutinas/rutina10.jpg"
+    },
+    {
+        "id_rutina": 31,
+        "id_usuario": 11,
+        "nombre": "Hipertrofia Equilibrada",
+        "descripcion": "Distribución equilibrada del trabajo muscular.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina01.jpg"
+    },
+    {
+        "id_rutina": 32,
+        "id_usuario": 11,
+        "nombre": "Calistenia Intermedia",
+        "descripcion": "Progresiones de ejercicios con peso corporal.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina02.jpg"
+    },
+    {
+        "id_rutina": 33,
+        "id_usuario": 11,
+        "nombre": "Espalda y Hombros",
+        "descripcion": "Rutina con prioridad en espalda y hombros.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina03.jpg"
+    },
+    {
+        "id_rutina": 34,
+        "id_usuario": 12,
+        "nombre": "Fuerza con Mancuernas",
+        "descripcion": "Entrenamiento de fuerza utilizando mancuernas.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina04.jpg"
+    },
+    {
+        "id_rutina": 35,
+        "id_usuario": 12,
+        "nombre": "Circuito de Resistencia",
+        "descripcion": "Circuitos orientados a la resistencia muscular.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina05.jpg"
+    },
+    {
+        "id_rutina": 36,
+        "id_usuario": 12,
+        "nombre": "Torso Pierna Flexible",
+        "descripcion": "Alternancia de torso y piernas en tres sesiones semanales.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina06.jpg"
+    },
+    {
+        "id_rutina": 37,
+        "id_usuario": 13,
+        "nombre": "Hipertrofia de Piernas",
+        "descripcion": "Entrenamiento orientado al desarrollo del tren inferior.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 4,
+        "imagen": "../imagenes/rutinas/rutina07.jpg"
+    },
+    {
+        "id_rutina": 38,
+        "id_usuario": 13,
+        "nombre": "Full Body Intermedio",
+        "descripcion": "Rutina de cuerpo completo para nivel intermedio.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina08.jpg"
+    },
+    {
+        "id_rutina": 39,
+        "id_usuario": 14,
+        "nombre": "Fuerza Funcional",
+        "descripcion": "Ejercicios de fuerza basados en patrones funcionales.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 3,
+        "imagen": "../imagenes/rutinas/rutina09.jpg"
+    },
+    {
+        "id_rutina": 40,
+        "id_usuario": 14,
+        "nombre": "Hipertrofia Clásica",
+        "descripcion": "División muscular tradicional con cinco sesiones.",
+        "fechaCreacion": "2026-11-26",
+        "diasSemana": 5,
+        "imagen": "../imagenes/rutinas/rutina10.jpg"
+    }
+]

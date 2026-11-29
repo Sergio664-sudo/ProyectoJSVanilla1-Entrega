@@ -1,0 +1,128 @@
+[
+    {
+        "id_usuario": 1,
+        "usuario": "alejandro.garcia",
+        "nombre": "Alejandro",
+        "apellidos": "García López",
+        "email": "alejandro@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-01"
+    },
+    {
+        "id_usuario": 2,
+        "usuario": "lucia.martinez",
+        "nombre": "Lucía",
+        "apellidos": "Martínez Ruiz",
+        "email": "lucia@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-02"
+    },
+    {
+        "id_usuario": 3,
+        "usuario": "daniel.sanchez",
+        "nombre": "Daniel",
+        "apellidos": "Sánchez Pérez",
+        "email": "daniel@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-03"
+    },
+    {
+        "id_usuario": 4,
+        "usuario": "marta.fernandez",
+        "nombre": "Marta",
+        "apellidos": "Fernández Díaz",
+        "email": "marta@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-04"
+    },
+    {
+        "id_usuario": 5,
+        "usuario": "pablo.gomez",
+        "nombre": "Pablo",
+        "apellidos": "Gómez Martín",
+        "email": "pablo@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-05"
+    },
+    {
+        "id_usuario": 6,
+        "usuario": "laura.jimenez",
+        "nombre": "Laura",
+        "apellidos": "Jiménez Moreno",
+        "email": "laura@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-06"
+    },
+    {
+        "id_usuario": 7,
+        "usuario": "david.munoz",
+        "nombre": "David",
+        "apellidos": "Muñoz Romero",
+        "email": "david@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-07"
+    },
+    {
+        "id_usuario": 8,
+        "usuario": "sara.alonso",
+        "nombre": "Sara",
+        "apellidos": "Alonso Navarro",
+        "email": "sara@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-08"
+    },
+    {
+        "id_usuario": 9,
+        "usuario": "adrian.torres",
+        "nombre": "Adrián",
+        "apellidos": "Torres Ramos",
+        "email": "adrian@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-09"
+    },
+    {
+        "id_usuario": 10,
+        "usuario": "elena.gil",
+        "nombre": "Elena",
+        "apellidos": "Gil Serrano",
+        "email": "elena@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-10"
+    },
+    {
+        "id_usuario": 11,
+        "usuario": "javier.molina",
+        "nombre": "Javier",
+        "apellidos": "Molina Castro",
+        "email": "javier@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-11"
+    },
+    {
+        "id_usuario": 12,
+        "usuario": "paula.ortiz",
+        "nombre": "Paula",
+        "apellidos": "Ortiz Rubio",
+        "email": "paula@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-12"
+    },
+    {
+        "id_usuario": 13,
+        "usuario": "marcos.delgado",
+        "nombre": "Marcos",
+        "apellidos": "Delgado Iglesias",
+        "email": "marcos@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-13"
+    },
+    {
+        "id_usuario": 14,
+        "usuario": "cristina.vega",
+        "nombre": "Cristina",
+        "apellidos": "Vega Santos",
+        "email": "cristina@gmail.com",
+        "contraseña": "123",
+        "fechaRegistro": "2026-11-14"
+    }
+]

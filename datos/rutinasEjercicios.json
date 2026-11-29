@@ -1,0 +1,2992 @@
+[
+    {
+        "id_rutinaEjercicio": 1,
+        "id_rutina": 1,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 2,
+        "id_rutina": 1,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 3,
+        "id_rutina": 1,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 4,
+        "id_rutina": 1,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 5,
+        "id_rutina": 1,
+        "id_ejercicio": 8
+    },
+    {
+        "id_rutinaEjercicio": 6,
+        "id_rutina": 1,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 7,
+        "id_rutina": 1,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 8,
+        "id_rutina": 1,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 9,
+        "id_rutina": 1,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 10,
+        "id_rutina": 1,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 11,
+        "id_rutina": 1,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 12,
+        "id_rutina": 1,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 13,
+        "id_rutina": 1,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 14,
+        "id_rutina": 1,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 15,
+        "id_rutina": 1,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 26,
+        "id_rutina": 1,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 27,
+        "id_rutina": 1,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 28,
+        "id_rutina": 1,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 29,
+        "id_rutina": 1,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 30,
+        "id_rutina": 1,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 31,
+        "id_rutina": 2,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 32,
+        "id_rutina": 2,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 33,
+        "id_rutina": 2,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 34,
+        "id_rutina": 2,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 35,
+        "id_rutina": 2,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 36,
+        "id_rutina": 2,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 37,
+        "id_rutina": 2,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 38,
+        "id_rutina": 2,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 39,
+        "id_rutina": 2,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 40,
+        "id_rutina": 2,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 41,
+        "id_rutina": 2,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 42,
+        "id_rutina": 2,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 43,
+        "id_rutina": 2,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 44,
+        "id_rutina": 2,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 45,
+        "id_rutina": 2,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 46,
+        "id_rutina": 2,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 47,
+        "id_rutina": 2,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 48,
+        "id_rutina": 2,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 49,
+        "id_rutina": 3,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 50,
+        "id_rutina": 3,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 51,
+        "id_rutina": 3,
+        "id_ejercicio": 3
+    },
+    {
+        "id_rutinaEjercicio": 52,
+        "id_rutina": 3,
+        "id_ejercicio": 4
+    },
+    {
+        "id_rutinaEjercicio": 53,
+        "id_rutina": 3,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 54,
+        "id_rutina": 3,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 55,
+        "id_rutina": 3,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 56,
+        "id_rutina": 3,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 57,
+        "id_rutina": 3,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 58,
+        "id_rutina": 3,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 59,
+        "id_rutina": 3,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 60,
+        "id_rutina": 3,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 61,
+        "id_rutina": 3,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 62,
+        "id_rutina": 3,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 63,
+        "id_rutina": 3,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 66,
+        "id_rutina": 3,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 67,
+        "id_rutina": 3,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 68,
+        "id_rutina": 3,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 70,
+        "id_rutina": 3,
+        "id_ejercicio": 11
+    },
+    {
+        "id_rutinaEjercicio": 73,
+        "id_rutina": 3,
+        "id_ejercicio": 6
+    },
+    {
+        "id_rutinaEjercicio": 74,
+        "id_rutina": 3,
+        "id_ejercicio": 8
+    },
+    {
+        "id_rutinaEjercicio": 75,
+        "id_rutina": 4,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 76,
+        "id_rutina": 4,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 77,
+        "id_rutina": 4,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 78,
+        "id_rutina": 4,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 79,
+        "id_rutina": 4,
+        "id_ejercicio": 4
+    },
+    {
+        "id_rutinaEjercicio": 80,
+        "id_rutina": 4,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 81,
+        "id_rutina": 4,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 82,
+        "id_rutina": 4,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 83,
+        "id_rutina": 4,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 84,
+        "id_rutina": 4,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 85,
+        "id_rutina": 4,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 86,
+        "id_rutina": 4,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 87,
+        "id_rutina": 4,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 88,
+        "id_rutina": 4,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 89,
+        "id_rutina": 4,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 90,
+        "id_rutina": 4,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 102,
+        "id_rutina": 4,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 103,
+        "id_rutina": 4,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 104,
+        "id_rutina": 4,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 105,
+        "id_rutina": 4,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 106,
+        "id_rutina": 4,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 107,
+        "id_rutina": 5,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 108,
+        "id_rutina": 5,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 109,
+        "id_rutina": 5,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 110,
+        "id_rutina": 5,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 111,
+        "id_rutina": 5,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 112,
+        "id_rutina": 5,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 113,
+        "id_rutina": 5,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 114,
+        "id_rutina": 5,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 115,
+        "id_rutina": 5,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 116,
+        "id_rutina": 5,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 117,
+        "id_rutina": 5,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 124,
+        "id_rutina": 5,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 125,
+        "id_rutina": 5,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 126,
+        "id_rutina": 5,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 127,
+        "id_rutina": 5,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 128,
+        "id_rutina": 5,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 129,
+        "id_rutina": 6,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 130,
+        "id_rutina": 6,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 131,
+        "id_rutina": 6,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 133,
+        "id_rutina": 6,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 134,
+        "id_rutina": 6,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 138,
+        "id_rutina": 7,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 139,
+        "id_rutina": 7,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 140,
+        "id_rutina": 7,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 141,
+        "id_rutina": 7,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 142,
+        "id_rutina": 7,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 143,
+        "id_rutina": 7,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 144,
+        "id_rutina": 7,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 145,
+        "id_rutina": 7,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 146,
+        "id_rutina": 7,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 147,
+        "id_rutina": 7,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 148,
+        "id_rutina": 7,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 155,
+        "id_rutina": 7,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 156,
+        "id_rutina": 7,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 157,
+        "id_rutina": 7,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 158,
+        "id_rutina": 7,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 159,
+        "id_rutina": 7,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 160,
+        "id_rutina": 8,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 161,
+        "id_rutina": 8,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 162,
+        "id_rutina": 8,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 163,
+        "id_rutina": 8,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 164,
+        "id_rutina": 8,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 165,
+        "id_rutina": 8,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 166,
+        "id_rutina": 8,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 167,
+        "id_rutina": 8,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 168,
+        "id_rutina": 8,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 169,
+        "id_rutina": 8,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 170,
+        "id_rutina": 8,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 171,
+        "id_rutina": 8,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 172,
+        "id_rutina": 8,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 173,
+        "id_rutina": 8,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 174,
+        "id_rutina": 8,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 175,
+        "id_rutina": 8,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 176,
+        "id_rutina": 8,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 177,
+        "id_rutina": 8,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 178,
+        "id_rutina": 9,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 179,
+        "id_rutina": 9,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 180,
+        "id_rutina": 9,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 181,
+        "id_rutina": 9,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 182,
+        "id_rutina": 9,
+        "id_ejercicio": 8
+    },
+    {
+        "id_rutinaEjercicio": 183,
+        "id_rutina": 9,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 184,
+        "id_rutina": 9,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 185,
+        "id_rutina": 9,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 186,
+        "id_rutina": 9,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 187,
+        "id_rutina": 9,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 188,
+        "id_rutina": 9,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 189,
+        "id_rutina": 9,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 195,
+        "id_rutina": 9,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 201,
+        "id_rutina": 9,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 202,
+        "id_rutina": 10,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 203,
+        "id_rutina": 10,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 204,
+        "id_rutina": 10,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 205,
+        "id_rutina": 10,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 206,
+        "id_rutina": 10,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 207,
+        "id_rutina": 10,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 208,
+        "id_rutina": 10,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 209,
+        "id_rutina": 10,
+        "id_ejercicio": 24
+    },
+    {
+        "id_rutinaEjercicio": 210,
+        "id_rutina": 10,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 211,
+        "id_rutina": 10,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 212,
+        "id_rutina": 10,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 213,
+        "id_rutina": 10,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 214,
+        "id_rutina": 10,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 215,
+        "id_rutina": 10,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 216,
+        "id_rutina": 10,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 217,
+        "id_rutina": 10,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 218,
+        "id_rutina": 10,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 223,
+        "id_rutina": 11,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 224,
+        "id_rutina": 11,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 225,
+        "id_rutina": 11,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 227,
+        "id_rutina": 11,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 228,
+        "id_rutina": 11,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 230,
+        "id_rutina": 11,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 231,
+        "id_rutina": 11,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 233,
+        "id_rutina": 11,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 234,
+        "id_rutina": 11,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 235,
+        "id_rutina": 11,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 236,
+        "id_rutina": 11,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 238,
+        "id_rutina": 11,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 239,
+        "id_rutina": 11,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 241,
+        "id_rutina": 11,
+        "id_ejercicio": 8
+    },
+    {
+        "id_rutinaEjercicio": 242,
+        "id_rutina": 11,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 246,
+        "id_rutina": 11,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 247,
+        "id_rutina": 12,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 248,
+        "id_rutina": 12,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 249,
+        "id_rutina": 12,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 250,
+        "id_rutina": 12,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 251,
+        "id_rutina": 12,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 252,
+        "id_rutina": 12,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 253,
+        "id_rutina": 12,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 254,
+        "id_rutina": 12,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 255,
+        "id_rutina": 12,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 256,
+        "id_rutina": 12,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 257,
+        "id_rutina": 12,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 258,
+        "id_rutina": 12,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 259,
+        "id_rutina": 12,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 260,
+        "id_rutina": 12,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 261,
+        "id_rutina": 12,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 262,
+        "id_rutina": 12,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 263,
+        "id_rutina": 12,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 264,
+        "id_rutina": 12,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 265,
+        "id_rutina": 13,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 266,
+        "id_rutina": 13,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 267,
+        "id_rutina": 13,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 268,
+        "id_rutina": 13,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 269,
+        "id_rutina": 13,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 270,
+        "id_rutina": 13,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 271,
+        "id_rutina": 13,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 272,
+        "id_rutina": 13,
+        "id_ejercicio": 4
+    },
+    {
+        "id_rutinaEjercicio": 275,
+        "id_rutina": 13,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 276,
+        "id_rutina": 13,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 277,
+        "id_rutina": 13,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 278,
+        "id_rutina": 13,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 279,
+        "id_rutina": 13,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 280,
+        "id_rutina": 13,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 287,
+        "id_rutina": 14,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 288,
+        "id_rutina": 14,
+        "id_ejercicio": 7
+    },
+    {
+        "id_rutinaEjercicio": 289,
+        "id_rutina": 14,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 290,
+        "id_rutina": 14,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 291,
+        "id_rutina": 14,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 295,
+        "id_rutina": 14,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 300,
+        "id_rutina": 15,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 301,
+        "id_rutina": 15,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 302,
+        "id_rutina": 15,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 303,
+        "id_rutina": 15,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 304,
+        "id_rutina": 15,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 305,
+        "id_rutina": 15,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 306,
+        "id_rutina": 15,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 307,
+        "id_rutina": 15,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 308,
+        "id_rutina": 15,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 309,
+        "id_rutina": 15,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 310,
+        "id_rutina": 15,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 311,
+        "id_rutina": 15,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 312,
+        "id_rutina": 15,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 313,
+        "id_rutina": 15,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 314,
+        "id_rutina": 15,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 315,
+        "id_rutina": 15,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 316,
+        "id_rutina": 15,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 317,
+        "id_rutina": 15,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 318,
+        "id_rutina": 16,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 319,
+        "id_rutina": 16,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 320,
+        "id_rutina": 16,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 321,
+        "id_rutina": 16,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 322,
+        "id_rutina": 16,
+        "id_ejercicio": 8
+    },
+    {
+        "id_rutinaEjercicio": 323,
+        "id_rutina": 16,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 324,
+        "id_rutina": 16,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 325,
+        "id_rutina": 16,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 326,
+        "id_rutina": 16,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 327,
+        "id_rutina": 16,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 328,
+        "id_rutina": 16,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 329,
+        "id_rutina": 16,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 330,
+        "id_rutina": 16,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 331,
+        "id_rutina": 16,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 332,
+        "id_rutina": 16,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 333,
+        "id_rutina": 17,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 334,
+        "id_rutina": 17,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 335,
+        "id_rutina": 17,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 336,
+        "id_rutina": 17,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 337,
+        "id_rutina": 17,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 338,
+        "id_rutina": 17,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 339,
+        "id_rutina": 17,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 340,
+        "id_rutina": 17,
+        "id_ejercicio": 24
+    },
+    {
+        "id_rutinaEjercicio": 341,
+        "id_rutina": 17,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 342,
+        "id_rutina": 17,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 343,
+        "id_rutina": 17,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 348,
+        "id_rutina": 18,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 349,
+        "id_rutina": 18,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 350,
+        "id_rutina": 18,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 351,
+        "id_rutina": 18,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 352,
+        "id_rutina": 18,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 353,
+        "id_rutina": 18,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 354,
+        "id_rutina": 18,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 355,
+        "id_rutina": 18,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 356,
+        "id_rutina": 18,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 357,
+        "id_rutina": 18,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 358,
+        "id_rutina": 18,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 359,
+        "id_rutina": 18,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 360,
+        "id_rutina": 18,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 361,
+        "id_rutina": 18,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 362,
+        "id_rutina": 18,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 363,
+        "id_rutina": 18,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 364,
+        "id_rutina": 18,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 365,
+        "id_rutina": 18,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 366,
+        "id_rutina": 19,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 367,
+        "id_rutina": 19,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 368,
+        "id_rutina": 19,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 369,
+        "id_rutina": 19,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 370,
+        "id_rutina": 19,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 372,
+        "id_rutina": 19,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 373,
+        "id_rutina": 19,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 374,
+        "id_rutina": 19,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 375,
+        "id_rutina": 19,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 377,
+        "id_rutina": 19,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 378,
+        "id_rutina": 19,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 382,
+        "id_rutina": 19,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 383,
+        "id_rutina": 19,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 384,
+        "id_rutina": 19,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 385,
+        "id_rutina": 19,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 386,
+        "id_rutina": 19,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 387,
+        "id_rutina": 20,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 388,
+        "id_rutina": 20,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 389,
+        "id_rutina": 20,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 390,
+        "id_rutina": 20,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 391,
+        "id_rutina": 20,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 392,
+        "id_rutina": 20,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 393,
+        "id_rutina": 20,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 394,
+        "id_rutina": 20,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 395,
+        "id_rutina": 20,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 396,
+        "id_rutina": 20,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 397,
+        "id_rutina": 20,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 398,
+        "id_rutina": 20,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 399,
+        "id_rutina": 20,
+        "id_ejercicio": 4
+    },
+    {
+        "id_rutinaEjercicio": 402,
+        "id_rutina": 20,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 404,
+        "id_rutina": 20,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 408,
+        "id_rutina": 20,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 409,
+        "id_rutina": 21,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 410,
+        "id_rutina": 21,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 411,
+        "id_rutina": 21,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 412,
+        "id_rutina": 21,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 413,
+        "id_rutina": 21,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 414,
+        "id_rutina": 21,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 419,
+        "id_rutina": 21,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 420,
+        "id_rutina": 21,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 427,
+        "id_rutina": 22,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 428,
+        "id_rutina": 22,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 429,
+        "id_rutina": 22,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 431,
+        "id_rutina": 22,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 432,
+        "id_rutina": 22,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 436,
+        "id_rutina": 23,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 437,
+        "id_rutina": 23,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 438,
+        "id_rutina": 23,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 439,
+        "id_rutina": 23,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 440,
+        "id_rutina": 23,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 441,
+        "id_rutina": 23,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 442,
+        "id_rutina": 23,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 443,
+        "id_rutina": 23,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 444,
+        "id_rutina": 23,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 445,
+        "id_rutina": 23,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 446,
+        "id_rutina": 23,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 447,
+        "id_rutina": 23,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 448,
+        "id_rutina": 23,
+        "id_ejercicio": 4
+    },
+    {
+        "id_rutinaEjercicio": 451,
+        "id_rutina": 23,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 452,
+        "id_rutina": 23,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 453,
+        "id_rutina": 23,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 454,
+        "id_rutina": 23,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 455,
+        "id_rutina": 23,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 456,
+        "id_rutina": 23,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 457,
+        "id_rutina": 24,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 458,
+        "id_rutina": 24,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 459,
+        "id_rutina": 24,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 460,
+        "id_rutina": 24,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 462,
+        "id_rutina": 24,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 463,
+        "id_rutina": 24,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 464,
+        "id_rutina": 24,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 467,
+        "id_rutina": 24,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 468,
+        "id_rutina": 24,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 469,
+        "id_rutina": 25,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 470,
+        "id_rutina": 25,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 471,
+        "id_rutina": 25,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 472,
+        "id_rutina": 25,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 473,
+        "id_rutina": 25,
+        "id_ejercicio": 4
+    },
+    {
+        "id_rutinaEjercicio": 474,
+        "id_rutina": 25,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 475,
+        "id_rutina": 25,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 476,
+        "id_rutina": 25,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 477,
+        "id_rutina": 25,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 478,
+        "id_rutina": 25,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 484,
+        "id_rutina": 25,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 485,
+        "id_rutina": 25,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 486,
+        "id_rutina": 25,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 487,
+        "id_rutina": 25,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 488,
+        "id_rutina": 25,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 489,
+        "id_rutina": 25,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 490,
+        "id_rutina": 26,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 491,
+        "id_rutina": 26,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 492,
+        "id_rutina": 26,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 493,
+        "id_rutina": 26,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 494,
+        "id_rutina": 26,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 495,
+        "id_rutina": 26,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 496,
+        "id_rutina": 26,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 497,
+        "id_rutina": 26,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 498,
+        "id_rutina": 26,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 499,
+        "id_rutina": 26,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 500,
+        "id_rutina": 26,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 501,
+        "id_rutina": 26,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 502,
+        "id_rutina": 26,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 503,
+        "id_rutina": 26,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 504,
+        "id_rutina": 26,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 505,
+        "id_rutina": 26,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 506,
+        "id_rutina": 26,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 507,
+        "id_rutina": 26,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 508,
+        "id_rutina": 27,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 509,
+        "id_rutina": 27,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 510,
+        "id_rutina": 27,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 511,
+        "id_rutina": 27,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 512,
+        "id_rutina": 27,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 513,
+        "id_rutina": 27,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 514,
+        "id_rutina": 27,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 515,
+        "id_rutina": 27,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 516,
+        "id_rutina": 27,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 517,
+        "id_rutina": 27,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 518,
+        "id_rutina": 27,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 520,
+        "id_rutina": 27,
+        "id_ejercicio": 11
+    },
+    {
+        "id_rutinaEjercicio": 521,
+        "id_rutina": 27,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 523,
+        "id_rutina": 27,
+        "id_ejercicio": 6
+    },
+    {
+        "id_rutinaEjercicio": 524,
+        "id_rutina": 27,
+        "id_ejercicio": 8
+    },
+    {
+        "id_rutinaEjercicio": 526,
+        "id_rutina": 27,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 527,
+        "id_rutina": 27,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 531,
+        "id_rutina": 28,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 532,
+        "id_rutina": 28,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 533,
+        "id_rutina": 28,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 534,
+        "id_rutina": 28,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 535,
+        "id_rutina": 28,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 536,
+        "id_rutina": 28,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 537,
+        "id_rutina": 28,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 538,
+        "id_rutina": 28,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 539,
+        "id_rutina": 28,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 540,
+        "id_rutina": 28,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 543,
+        "id_rutina": 28,
+        "id_ejercicio": 24
+    },
+    {
+        "id_rutinaEjercicio": 546,
+        "id_rutina": 29,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 547,
+        "id_rutina": 29,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 548,
+        "id_rutina": 29,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 549,
+        "id_rutina": 29,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 550,
+        "id_rutina": 29,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 551,
+        "id_rutina": 29,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 552,
+        "id_rutina": 29,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 553,
+        "id_rutina": 29,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 554,
+        "id_rutina": 29,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 555,
+        "id_rutina": 29,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 556,
+        "id_rutina": 29,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 557,
+        "id_rutina": 29,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 558,
+        "id_rutina": 30,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 559,
+        "id_rutina": 30,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 560,
+        "id_rutina": 30,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 561,
+        "id_rutina": 30,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 562,
+        "id_rutina": 30,
+        "id_ejercicio": 8
+    },
+    {
+        "id_rutinaEjercicio": 563,
+        "id_rutina": 30,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 564,
+        "id_rutina": 30,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 565,
+        "id_rutina": 30,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 566,
+        "id_rutina": 30,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 567,
+        "id_rutina": 30,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 568,
+        "id_rutina": 30,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 569,
+        "id_rutina": 30,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 570,
+        "id_rutina": 30,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 571,
+        "id_rutina": 30,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 572,
+        "id_rutina": 30,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 583,
+        "id_rutina": 30,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 584,
+        "id_rutina": 30,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 585,
+        "id_rutina": 30,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 586,
+        "id_rutina": 30,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 587,
+        "id_rutina": 30,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 588,
+        "id_rutina": 31,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 589,
+        "id_rutina": 31,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 590,
+        "id_rutina": 31,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 591,
+        "id_rutina": 31,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 592,
+        "id_rutina": 31,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 593,
+        "id_rutina": 31,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 594,
+        "id_rutina": 31,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 595,
+        "id_rutina": 31,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 596,
+        "id_rutina": 31,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 597,
+        "id_rutina": 31,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 598,
+        "id_rutina": 31,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 599,
+        "id_rutina": 31,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 600,
+        "id_rutina": 31,
+        "id_ejercicio": 4
+    },
+    {
+        "id_rutinaEjercicio": 603,
+        "id_rutina": 31,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 604,
+        "id_rutina": 31,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 605,
+        "id_rutina": 31,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 606,
+        "id_rutina": 31,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 607,
+        "id_rutina": 31,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 608,
+        "id_rutina": 31,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 609,
+        "id_rutina": 32,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 610,
+        "id_rutina": 32,
+        "id_ejercicio": 7
+    },
+    {
+        "id_rutinaEjercicio": 611,
+        "id_rutina": 32,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 612,
+        "id_rutina": 32,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 613,
+        "id_rutina": 32,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 617,
+        "id_rutina": 32,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 627,
+        "id_rutina": 33,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 628,
+        "id_rutina": 33,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 629,
+        "id_rutina": 33,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 630,
+        "id_rutina": 33,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 631,
+        "id_rutina": 33,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 632,
+        "id_rutina": 33,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 633,
+        "id_rutina": 33,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 634,
+        "id_rutina": 33,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 635,
+        "id_rutina": 33,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 636,
+        "id_rutina": 33,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 637,
+        "id_rutina": 33,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 642,
+        "id_rutina": 33,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 646,
+        "id_rutina": 33,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 647,
+        "id_rutina": 33,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 648,
+        "id_rutina": 34,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 649,
+        "id_rutina": 34,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 650,
+        "id_rutina": 34,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 651,
+        "id_rutina": 34,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 652,
+        "id_rutina": 34,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 653,
+        "id_rutina": 34,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 658,
+        "id_rutina": 34,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 664,
+        "id_rutina": 35,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 665,
+        "id_rutina": 35,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 666,
+        "id_rutina": 35,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 667,
+        "id_rutina": 35,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 668,
+        "id_rutina": 35,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 669,
+        "id_rutina": 35,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 670,
+        "id_rutina": 35,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 671,
+        "id_rutina": 35,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 672,
+        "id_rutina": 35,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 673,
+        "id_rutina": 35,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 674,
+        "id_rutina": 35,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 675,
+        "id_rutina": 35,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 676,
+        "id_rutina": 35,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 677,
+        "id_rutina": 35,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 678,
+        "id_rutina": 35,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 679,
+        "id_rutina": 35,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 680,
+        "id_rutina": 35,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 681,
+        "id_rutina": 35,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 682,
+        "id_rutina": 36,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 683,
+        "id_rutina": 36,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 684,
+        "id_rutina": 36,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 685,
+        "id_rutina": 36,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 686,
+        "id_rutina": 36,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 687,
+        "id_rutina": 36,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 688,
+        "id_rutina": 36,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 689,
+        "id_rutina": 36,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 690,
+        "id_rutina": 36,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 691,
+        "id_rutina": 36,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 692,
+        "id_rutina": 36,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 699,
+        "id_rutina": 37,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 700,
+        "id_rutina": 37,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 701,
+        "id_rutina": 37,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 702,
+        "id_rutina": 37,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 703,
+        "id_rutina": 37,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 704,
+        "id_rutina": 37,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 705,
+        "id_rutina": 37,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 706,
+        "id_rutina": 37,
+        "id_ejercicio": 24
+    },
+    {
+        "id_rutinaEjercicio": 707,
+        "id_rutina": 37,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 708,
+        "id_rutina": 37,
+        "id_ejercicio": 30
+    },
+    {
+        "id_rutinaEjercicio": 709,
+        "id_rutina": 37,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 710,
+        "id_rutina": 37,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 711,
+        "id_rutina": 37,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 712,
+        "id_rutina": 37,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 713,
+        "id_rutina": 37,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 714,
+        "id_rutina": 37,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 715,
+        "id_rutina": 37,
+        "id_ejercicio": 20
+    },
+    {
+        "id_rutinaEjercicio": 720,
+        "id_rutina": 38,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 721,
+        "id_rutina": 38,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 722,
+        "id_rutina": 38,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 723,
+        "id_rutina": 38,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 724,
+        "id_rutina": 38,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 725,
+        "id_rutina": 38,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 726,
+        "id_rutina": 38,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 727,
+        "id_rutina": 38,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 728,
+        "id_rutina": 38,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 729,
+        "id_rutina": 38,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 730,
+        "id_rutina": 38,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 731,
+        "id_rutina": 38,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 732,
+        "id_rutina": 38,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 733,
+        "id_rutina": 38,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 734,
+        "id_rutina": 38,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 735,
+        "id_rutina": 38,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 736,
+        "id_rutina": 38,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 737,
+        "id_rutina": 38,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 738,
+        "id_rutina": 39,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 739,
+        "id_rutina": 39,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 740,
+        "id_rutina": 39,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 741,
+        "id_rutina": 39,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 742,
+        "id_rutina": 39,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 743,
+        "id_rutina": 39,
+        "id_ejercicio": 31
+    },
+    {
+        "id_rutinaEjercicio": 744,
+        "id_rutina": 39,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 745,
+        "id_rutina": 39,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 746,
+        "id_rutina": 39,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 747,
+        "id_rutina": 39,
+        "id_ejercicio": 21
+    },
+    {
+        "id_rutinaEjercicio": 748,
+        "id_rutina": 39,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 749,
+        "id_rutina": 39,
+        "id_ejercicio": 33
+    },
+    {
+        "id_rutinaEjercicio": 750,
+        "id_rutina": 39,
+        "id_ejercicio": 23
+    },
+    {
+        "id_rutinaEjercicio": 751,
+        "id_rutina": 39,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 752,
+        "id_rutina": 39,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 753,
+        "id_rutina": 39,
+        "id_ejercicio": 27
+    },
+    {
+        "id_rutinaEjercicio": 754,
+        "id_rutina": 39,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 755,
+        "id_rutina": 39,
+        "id_ejercicio": 32
+    },
+    {
+        "id_rutinaEjercicio": 756,
+        "id_rutina": 40,
+        "id_ejercicio": 1
+    },
+    {
+        "id_rutinaEjercicio": 757,
+        "id_rutina": 40,
+        "id_ejercicio": 2
+    },
+    {
+        "id_rutinaEjercicio": 758,
+        "id_rutina": 40,
+        "id_ejercicio": 3
+    },
+    {
+        "id_rutinaEjercicio": 759,
+        "id_rutina": 40,
+        "id_ejercicio": 4
+    },
+    {
+        "id_rutinaEjercicio": 760,
+        "id_rutina": 40,
+        "id_ejercicio": 35
+    },
+    {
+        "id_rutinaEjercicio": 761,
+        "id_rutina": 40,
+        "id_ejercicio": 36
+    },
+    {
+        "id_rutinaEjercicio": 762,
+        "id_rutina": 40,
+        "id_ejercicio": 37
+    },
+    {
+        "id_rutinaEjercicio": 763,
+        "id_rutina": 40,
+        "id_ejercicio": 14
+    },
+    {
+        "id_rutinaEjercicio": 764,
+        "id_rutina": 40,
+        "id_ejercicio": 16
+    },
+    {
+        "id_rutinaEjercicio": 765,
+        "id_rutina": 40,
+        "id_ejercicio": 17
+    },
+    {
+        "id_rutinaEjercicio": 766,
+        "id_rutina": 40,
+        "id_ejercicio": 25
+    },
+    {
+        "id_rutinaEjercicio": 767,
+        "id_rutina": 40,
+        "id_ejercicio": 18
+    },
+    {
+        "id_rutinaEjercicio": 768,
+        "id_rutina": 40,
+        "id_ejercicio": 26
+    },
+    {
+        "id_rutinaEjercicio": 769,
+        "id_rutina": 40,
+        "id_ejercicio": 29
+    },
+    {
+        "id_rutinaEjercicio": 770,
+        "id_rutina": 40,
+        "id_ejercicio": 13
+    },
+    {
+        "id_rutinaEjercicio": 773,
+        "id_rutina": 40,
+        "id_ejercicio": 9
+    },
+    {
+        "id_rutinaEjercicio": 774,
+        "id_rutina": 40,
+        "id_ejercicio": 5
+    },
+    {
+        "id_rutinaEjercicio": 775,
+        "id_rutina": 40,
+        "id_ejercicio": 10
+    },
+    {
+        "id_rutinaEjercicio": 777,
+        "id_rutina": 40,
+        "id_ejercicio": 11
+    },
+    {
+        "id_rutinaEjercicio": 780,
+        "id_rutina": 40,
+        "id_ejercicio": 6
+    },
+    {
+        "id_rutinaEjercicio": 781,
+        "id_rutina": 40,
+        "id_ejercicio": 8
+    }
+]

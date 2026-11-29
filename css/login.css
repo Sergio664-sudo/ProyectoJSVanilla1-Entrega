@@ -1,0 +1,198 @@
+
+/* ========================================
+   FORMULARIO DE INICIO DE SESIÓN
+======================================== */
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    background-color: var(--superficie);
+    border: 1px solid var(--bronce);
+    border-top: 3px solid var(--verde);
+    border-radius: 10px;
+    box-shadow: 0 0 30px #84cc1615;
+}
+
+/* ========================================
+   TÍTULO Y LEMA
+======================================== */
+
+.login-container h1 {
+    margin: 0;
+    color: var(--texto);
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.login-lema {
+    color: var(--bronce);
+    text-align: center;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    margin: 15px 0 35px;
+}
+
+/* ========================================
+   CAMPOS DEL FORMULARIO
+======================================== */
+
+#formLogin {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formLogin label {
+    color: var(--texto);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+#formLogin input {
+    width: 100%;
+    background-color: var(--fondo);
+    color: var(--texto);
+    border: 1px solid #414941;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 12px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+#formLogin input::placeholder {
+    color: #858B85;
+}
+
+#formLogin input:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 10px #84cc1625;
+}
+
+/* ========================================
+   BOTÓN ENTRAR
+======================================== */
+
+#formLogin button {
+    background-color: var(--verde);
+    color: var(--fondo);
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+#formLogin button:hover {
+    background-color: #A3E635;
+    box-shadow: 0 0 20px #84cc1640;
+}
+
+#formLogin button:active {
+    transform: scale(0.98);
+}
+
+/* ========================================
+   RECUPERAR CONTRASEÑA
+======================================== */
+
+.login-container .recuperar {
+    color: var(--bronce);
+    text-decoration: none;
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 10px;
+    transition: 0.25s ease;
+}
+
+.login-container .recuperar:hover {
+    color: var(--texto);
+}
+
+/* ========================================
+   REGISTRO
+======================================== */
+
+.registro {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #303630;
+    color: var(--texto);
+    font-size: 0.9rem;
+}
+
+.registro a {
+    display: block;
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid var(--bronce);
+    border-radius: 6px;
+    color: var(--bronce);
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.registro a:hover {
+    background-color: var(--bronce);
+    color: var(--fondo);
+}
+
+/* ========================================
+   LEMA INFERIOR
+======================================== */
+
+.login-disciplina {
+    border-top: 1px solid #414941;
+    padding-top: 20px;
+    margin: 30px 0 10px;
+    color: var(--texto);
+    text-align: center;
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 480px) {
+
+    main {
+        padding: 30px 15px;
+    }
+
+    .login-container {
+        padding: 25px;
+    }
+
+    .login-container h1 {
+        font-size: 1.6rem;
+    }
+
+    .login-lema {
+        letter-spacing: 2px;
+    }
+
+    .login-disciplina {
+        letter-spacing: 1px;
+    }
+}

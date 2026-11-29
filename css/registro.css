@@ -1,0 +1,237 @@
+
+/* ========================================
+   FORMULARIO DE REGISTRO - ARES DARK
+======================================== */
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.registro-container {
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    background-color: var(--superficie);
+    border: 1px solid var(--bronce);
+    border-top: 3px solid var(--verde);
+    border-radius: 10px;
+    box-shadow: 0 0 30px #84cc1615;
+}
+
+/* ========================================
+   TÍTULO Y LEMA
+======================================== */
+
+.registro-container h1 {
+    margin: 0;
+    color: var(--texto);
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 900;
+    font-style: italic;
+}
+
+.registro-lema {
+    color: var(--bronce);
+    text-align: center;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    margin: 15px 0 35px;
+}
+
+/* ========================================
+   DISTRIBUCIÓN DEL FORMULARIO
+======================================== */
+
+#formRegistro {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 20px;
+}
+
+/* Distribución de los campos */
+
+#formRegistro label:nth-of-type(odd),
+#formRegistro input:nth-of-type(odd) {
+    grid-column: 1;
+}
+
+#formRegistro label:nth-of-type(even),
+#formRegistro input:nth-of-type(even) {
+    grid-column: 2;
+}
+
+#formRegistro label:nth-of-type(1),
+#formRegistro label:nth-of-type(2) {
+    grid-row: 1;
+}
+
+#formRegistro input:nth-of-type(1),
+#formRegistro input:nth-of-type(2) {
+    grid-row: 2;
+}
+
+#formRegistro label:nth-of-type(3),
+#formRegistro label:nth-of-type(4) {
+    grid-row: 3;
+}
+
+#formRegistro input:nth-of-type(3),
+#formRegistro input:nth-of-type(4) {
+    grid-row: 4;
+}
+
+#formRegistro label:nth-of-type(5),
+#formRegistro label:nth-of-type(6) {
+    grid-row: 5;
+}
+
+#formRegistro input:nth-of-type(5),
+#formRegistro input:nth-of-type(6) {
+    grid-row: 6;
+}
+
+/* ========================================
+   CAMPOS DEL FORMULARIO
+======================================== */
+
+#formRegistro label {
+    color: var(--texto);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+#formRegistro input {
+    width: 100%;
+    min-width: 0;
+    background-color: var(--fondo);
+    color: var(--texto);
+    border: 1px solid #414941;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 12px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+#formRegistro input::placeholder {
+    color: #858B85;
+}
+
+#formRegistro input:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 10px #84cc1625;
+}
+
+/* ========================================
+   BOTÓN CREAR CUENTA
+======================================== */
+
+#formRegistro button {
+    grid-column: 1 / -1;
+    background-color: var(--verde);
+    color: var(--fondo);
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 15px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+#formRegistro button:hover {
+    background-color: #A3E635;
+    box-shadow: 0 0 20px #84cc1640;
+}
+
+#formRegistro button:active {
+    transform: scale(0.98);
+}
+
+/* ========================================
+   ENLACE INICIAR SESIÓN
+======================================== */
+
+.iniciar-sesion {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #303630;
+    color: var(--texto);
+    font-size: 0.9rem;
+}
+
+.iniciar-sesion a {
+    display: block;
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid var(--bronce);
+    border-radius: 6px;
+    color: var(--bronce);
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.25s ease;
+}
+
+.iniciar-sesion a:hover {
+    background-color: var(--bronce);
+    color: var(--fondo);
+}
+
+/* ========================================
+   LEMA INFERIOR
+======================================== */
+
+.registro-disciplina {
+    border-top: 1px solid #414941;
+    padding-top: 20px;
+    margin: 30px 0 10px;
+    color: var(--texto);
+    text-align: center;
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+}
+
+/* ========================================
+   RESPONSIVE - MÓVIL
+======================================== */
+
+@media (max-width: 600px) {
+
+    main {
+        padding: 30px 15px;
+    }
+
+    .registro-container {
+        padding: 25px;
+    }
+
+    .registro-container h1 {
+        font-size: 1.6rem;
+    }
+
+    .registro-lema {
+        letter-spacing: 2px;
+    }
+
+    #formRegistro {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .registro-disciplina {
+        letter-spacing: 1px;
+    }
+}
