@@ -40,15 +40,162 @@ export class FooterComponente extends HTMLElement{
             ENLACE.appendChild(IMG)
             DIVREDES.appendChild(ENLACE)
         })
-        //COPYRIGHT ES MI CODIGO Y M LO MEREZCO
+        //COPYRIGHT ES MI CODIGO Y ME LO MEREZCO
         const COPYRIGHT = document.createElement("p")
         COPYRIGHT.textContent=`© ${new Date().getFullYear()} ${MARCA[0]}${MARCA[1]} : Desarrollado por Sergio Tormo`
         DIVCOPY.appendChild(COPYRIGHT)
         DIVPRINCIPAL.append(DIVCONTENIDO,DIVREDES,DIVCOPY)
         return DIVPRINCIPAL
     }
+    estilos(){
+    const STYLE = document.createElement("style")
+
+    STYLE.textContent = `
+        footer-app {
+            display: block;
+            width: 100%;
+            background-color: var(--superficie);
+            border-top: 2px solid var(--bronce);
+            margin-top: 50px;
+        }
+
+        footer-app > div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+            padding: 40px 20px 20px;
+        }
+
+        /* MARCA Y LEMA */
+
+        footer-app > div > div:first-child {
+            text-align: center;
+        }
+
+        footer-app h2 {
+            margin: 0 0 12px;
+            font-size: 2.2rem;
+            font-weight: 900;
+            font-style: italic;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        footer-app h2 span:first-child {
+            color: var(--bronce);
+        }
+
+        footer-app h2 span:last-child {
+            color: var(--verde);
+        }
+
+        footer-app .lema {
+            margin: 0;
+            color: var(--verde);
+            font-size: 0.85rem;
+            font-weight: 700;
+            font-style: italic;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+        }
+
+        /* REDES SOCIALES */
+
+        footer-app > div > div:nth-child(2) {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        footer-app a {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 48px;
+            height: 48px;
+            background-color: #000000;
+            border: 1px solid var(--bronce);
+            border-radius: 8px;
+            transition: 0.25s ease;
+        }
+
+        footer-app a:hover {
+            border-color: var(--verde);
+            transform: translateY(-4px);
+            box-shadow: 0 0 15px #84cc1640;
+        }
+
+        footer-app a:active {
+            transform: scale(0.95);
+        }
+
+        footer-app img {
+            display: block;
+            width: 25px;
+            height: 25px;
+            object-fit: contain;
+            transition: 0.25s ease;
+        }
+
+        footer-app a:hover img {
+            transform: scale(1.15);
+        }
+
+        /* COPYRIGHT */
+
+        footer-app > div > div:last-child {
+            width: 100%;
+            padding-top: 20px;
+            border-top: 1px solid #c9a45c30;
+            text-align: center;
+        }
+
+        footer-app > div > div:last-child p {
+            margin: 0;
+            color: var(--texto);
+            opacity: 0.65;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            line-height: 1.6;
+        }
+
+        /* MOVIL */
+
+        @media (max-width: 600px) {
+            footer-app > div {
+                padding: 30px 15px 20px;
+                gap: 20px;
+            }
+
+            footer-app h2 {
+                font-size: 1.7rem;
+            }
+
+            footer-app .lema {
+                font-size: 0.7rem;
+                letter-spacing: 2px;
+            }
+
+            footer-app a {
+                width: 40px;
+                height: 40px;
+            }
+
+            footer-app img {
+                width: 22px;
+                height: 22px;
+            }
+        }
+    `
+
+    return STYLE
+}
+
     connectedCallback(){
-        this.replaceChildren(this.template())
+        this.replaceChildren(this.estilos(),this.template())
     }
 }
 customElements.define("footer-app",FooterComponente)

@@ -1,4 +1,4 @@
-import { cargarDatosJSON,pintarCabecera,pintarFooter, generarCookieLema,recuperarCookie, filtrar } from "./auxiliar.js" 
+import { cargarDatosJSON,pintarCabecera,pintarFooter,crearDialogo,cerrarSession, generarCookieLema,recuperarCookie, filtrar } from "./auxiliar.js" 
 
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},

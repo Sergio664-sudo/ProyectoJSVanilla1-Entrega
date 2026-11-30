@@ -5,7 +5,7 @@
         "grupoMuscular": "Pecho",
         "urlVideo": "",
         "descripcion": "Press horizontal con barra sobre banco plano.",
-        "imagen": "./img/ejercicios/press_banca.jpg"
+        "imagen": "../imagenes/ejercicios/press_banca.jpg"
     },
     {
         "id_ejercicio": 2,
@@ -13,7 +13,7 @@
         "grupoMuscular": "Pecho",
         "urlVideo": "",
         "descripcion": "Press con mancuernas sobre banco inclinado.",
-        "imagen": "./img/ejercicios/press_inclinado.jpg"
+        "imagen": "../imagenes/ejercicios/press_inclinado.jpg"
     },
     {
         "id_ejercicio": 3,
@@ -21,7 +21,7 @@
         "grupoMuscular": "Pecho",
         "urlVideo": "",
         "descripcion": "Apertura y cierre de brazos sobre banco plano.",
-        "imagen": "./img/ejercicios/aperturas.jpg"
+        "imagen": "../imagenes/ejercicios/aperturas.jpg"
     },
     {
         "id_ejercicio": 4,
@@ -29,7 +29,7 @@
         "grupoMuscular": "Pecho",
         "urlVideo": "",
         "descripcion": "Aproximacion de los brazos utilizando poleas.",
-        "imagen": "./img/ejercicios/cruce_poleas.jpg"
+        "imagen": "../imagenes/ejercicios/cruce_poleas.jpg"
     },
     {
         "id_ejercicio": 5,
@@ -37,7 +37,7 @@
         "grupoMuscular": "Triceps",
         "urlVideo": "",
         "descripcion": "Extension de codos utilizando una polea alta.",
-        "imagen": "./img/ejercicios/triceps_polea.jpg"
+        "imagen": "../imagenes/ejercicios/triceps_polea.jpg"
     },
     {
         "id_ejercicio": 6,
@@ -45,7 +45,7 @@
         "grupoMuscular": "Triceps",
         "urlVideo": "",
         "descripcion": "Extension de codos con barra Z sobre banco plano.",
-        "imagen": "./img/ejercicios/press_frances.jpg"
+        "imagen": "../imagenes/ejercicios/press_frances.jpg"
     },
     {
         "id_ejercicio": 7,
@@ -53,7 +53,7 @@
         "grupoMuscular": "Triceps",
         "urlVideo": "",
         "descripcion": "Flexion y extension de brazos en barras paralelas.",
-        "imagen": "./img/ejercicios/fondos.jpg"
+        "imagen": "../imagenes/ejercicios/fondos.jpg"
     },
     {
         "id_ejercicio": 8,
@@ -61,7 +61,7 @@
         "grupoMuscular": "Triceps",
         "urlVideo": "",
         "descripcion": "Extension de codos por encima de la cabeza.",
-        "imagen": "./img/ejercicios/triceps_cabeza.jpg"
+        "imagen": "../imagenes/ejercicios/triceps_cabeza.jpg"
     },
     {
         "id_ejercicio": 9,
@@ -69,7 +69,7 @@
         "grupoMuscular": "Biceps",
         "urlVideo": "",
         "descripcion": "Flexion de codos utilizando una barra.",
-        "imagen": "./img/ejercicios/curl_barra.jpg"
+        "imagen": "../imagenes/ejercicios/curl_barra.jpg"
     },
     {
         "id_ejercicio": 10,
@@ -77,7 +77,7 @@
         "grupoMuscular": "Biceps",
         "urlVideo": "",
         "descripcion": "Flexion de codos con mancuernas y agarre neutro.",
-        "imagen": "./img/ejercicios/curl_martillo.jpg"
+        "imagen": "../imagenes/ejercicios/curl_martillo.jpg"
     },
     {
         "id_ejercicio": 11,
@@ -85,7 +85,7 @@
         "grupoMuscular": "Biceps",
         "urlVideo": "",
         "descripcion": "Flexion de codos con los brazos apoyados en un banco Scott.",
-        "imagen": "./img/ejercicios/curl_predicador.jpg"
+        "imagen": "../imagenes/ejercicios/curl_predicador.jpg"
     },
     {
         "id_ejercicio": 12,
@@ -93,7 +93,7 @@
         "grupoMuscular": "Biceps",
         "urlVideo": "",
         "descripcion": "Flexion de codos con mancuernas sobre banco inclinado.",
-        "imagen": "./img/ejercicios/curl_inclinado.jpg"
+        "imagen": "../imagenes/ejercicios/curl_inclinado.jpg"
     },
     {
         "id_ejercicio": 13,
@@ -101,7 +101,7 @@
         "grupoMuscular": "Hombro",
         "urlVideo": "",
         "descripcion": "Empuje vertical de una barra por encima de la cabeza.",
-        "imagen": "./img/ejercicios/press_militar.jpg"
+        "imagen": "../imagenes/ejercicios/press_militar.jpg"
     },
     {
         "id_ejercicio": 14,
@@ -109,7 +109,7 @@
         "grupoMuscular": "Hombro",
         "urlVideo": "",
         "descripcion": "Elevacion lateral de los brazos utilizando mancuernas.",
-        "imagen": "./img/ejercicios/elevaciones_laterales.jpg"
+        "imagen": "../imagenes/ejercicios/elevaciones_laterales.jpg"
     },
     {
         "id_ejercicio": 15,
@@ -117,7 +117,7 @@
         "grupoMuscular": "Hombro",
         "urlVideo": "",
         "descripcion": "Elevacion frontal de los brazos utilizando mancuernas.",
-        "imagen": "./img/ejercicios/elevaciones_frontales.jpg"
+        "imagen": "../imagenes/ejercicios/elevaciones_frontales.jpg"
     },
     {
         "id_ejercicio": 16,
@@ -125,7 +125,7 @@
         "grupoMuscular": "Hombro",
         "urlVideo": "",
         "descripcion": "Apertura de brazos con el torso inclinado para trabajar el deltoides posterior.",
-        "imagen": "./img/ejercicios/pajaros.jpg"
+        "imagen": "../imagenes/ejercicios/pajaros.jpg"
     },
     {
         "id_ejercicio": 17,
@@ -133,7 +133,7 @@
         "grupoMuscular": "Cuadriceps",
         "urlVideo": "",
         "descripcion": "Flexion y extension de rodillas y cadera con una barra.",
-        "imagen": "./img/ejercicios/sentadilla.jpg"
+        "imagen": "../imagenes/ejercicios/sentadilla.jpg"
     },
     {
         "id_ejercicio": 18,
@@ -141,7 +141,7 @@
         "grupoMuscular": "Cuadriceps",
         "urlVideo": "",
         "descripcion": "Empuje de una plataforma mediante la extension de las piernas.",
-        "imagen": "./img/ejercicios/prensa.jpg"
+        "imagen": "../imagenes/ejercicios/prensa.jpg"
     },
     {
         "id_ejercicio": 19,
@@ -149,7 +149,7 @@
         "grupoMuscular": "Cuadriceps",
         "urlVideo": "",
         "descripcion": "Extension de rodillas utilizando una maquina especifica.",
-        "imagen": "./img/ejercicios/extension_cuadriceps.jpg"
+        "imagen": "../imagenes/ejercicios/extension_cuadriceps.jpg"
     },
     {
         "id_ejercicio": 20,
@@ -157,7 +157,7 @@
         "grupoMuscular": "Cuadriceps",
         "urlVideo": "",
         "descripcion": "Sentadilla realizada en una maquina de recorrido guiado.",
-        "imagen": "./img/ejercicios/sentadilla_hack.jpg"
+        "imagen": "../imagenes/ejercicios/sentadilla_hack.jpg"
     },
     {
         "id_ejercicio": 21,
@@ -165,7 +165,7 @@
         "grupoMuscular": "Gluteo",
         "urlVideo": "",
         "descripcion": "Extension de cadera con la espalda apoyada sobre un banco.",
-        "imagen": "./img/ejercicios/hip_thrust.jpg"
+        "imagen": "../imagenes/ejercicios/hip_thrust.jpg"
     },
     {
         "id_ejercicio": 22,
@@ -173,7 +173,7 @@
         "grupoMuscular": "Gluteo",
         "urlVideo": "",
         "descripcion": "Extension de cadera hacia atras utilizando una polea baja.",
-        "imagen": "./img/ejercicios/patada_gluteo.jpg"
+        "imagen": "../imagenes/ejercicios/patada_gluteo.jpg"
     },
     {
         "id_ejercicio": 23,
@@ -181,7 +181,7 @@
         "grupoMuscular": "Gluteo",
         "urlVideo": "",
         "descripcion": "Sentadilla unilateral con el pie trasero apoyado sobre un banco.",
-        "imagen": "./img/ejercicios/sentadilla_bulgara.jpg"
+        "imagen": "../imagenes/ejercicios/sentadilla_bulgara.jpg"
     },
     {
         "id_ejercicio": 24,
@@ -189,7 +189,7 @@
         "grupoMuscular": "Gluteo",
         "urlVideo": "",
         "descripcion": "Separacion de las piernas contra resistencia para trabajar los gluteos.",
-        "imagen": "./img/ejercicios/abduccion_cadera.jpg"
+        "imagen": "../imagenes/ejercicios/abduccion_cadera.jpg"
     },
     {
         "id_ejercicio": 25,
@@ -197,7 +197,7 @@
         "grupoMuscular": "Femoral",
         "urlVideo": "",
         "descripcion": "Flexion y extension de cadera manteniendo las rodillas ligeramente flexionadas.",
-        "imagen": "./img/ejercicios/peso_muerto_rumano.jpg"
+        "imagen": "../imagenes/ejercicios/peso_muerto_rumano.jpg"
     },
     {
         "id_ejercicio": 26,
@@ -205,7 +205,7 @@
         "grupoMuscular": "Femoral",
         "urlVideo": "",
         "descripcion": "Flexion de rodillas en maquina desde una posicion tumbada.",
-        "imagen": "./img/ejercicios/curl_femoral_tumbado.jpg"
+        "imagen": "../imagenes/ejercicios/curl_femoral_tumbado.jpg"
     },
     {
         "id_ejercicio": 27,
@@ -213,7 +213,7 @@
         "grupoMuscular": "Femoral",
         "urlVideo": "",
         "descripcion": "Flexion de rodillas en maquina desde una posicion sentada.",
-        "imagen": "./img/ejercicios/curl_femoral_sentado.jpg"
+        "imagen": "../imagenes/ejercicios/curl_femoral_sentado.jpg"
     },
     {
         "id_ejercicio": 28,
@@ -221,7 +221,7 @@
         "grupoMuscular": "Femoral",
         "urlVideo": "",
         "descripcion": "Descenso controlado del torso desde una posicion de rodillas con los tobillos sujetos.",
-        "imagen": "./img/ejercicios/curl_nordico.jpg"
+        "imagen": "../imagenes/ejercicios/curl_nordico.jpg"
     },
     {
         "id_ejercicio": 29,
@@ -229,7 +229,7 @@
         "grupoMuscular": "Gemelo",
         "urlVideo": "",
         "descripcion": "Elevacion de los talones manteniendo las piernas extendidas.",
-        "imagen": "./img/ejercicios/gemelo_pie.jpg"
+        "imagen": "../imagenes/ejercicios/gemelo_pie.jpg"
     },
     {
         "id_ejercicio": 30,
@@ -237,7 +237,7 @@
         "grupoMuscular": "Gemelo",
         "urlVideo": "",
         "descripcion": "Elevacion de los talones con las rodillas flexionadas.",
-        "imagen": "./img/ejercicios/gemelo_sentado.jpg"
+        "imagen": "../imagenes/ejercicios/gemelo_sentado.jpg"
     },
     {
         "id_ejercicio": 31,
@@ -245,7 +245,7 @@
         "grupoMuscular": "Abdominales",
         "urlVideo": "",
         "descripcion": "Flexion del tronco desde una posicion tumbada.",
-        "imagen": "./img/ejercicios/crunch.jpg"
+        "imagen": "../imagenes/ejercicios/crunch.jpg"
     },
     {
         "id_ejercicio": 32,
@@ -253,7 +253,7 @@
         "grupoMuscular": "Abdominales",
         "urlVideo": "",
         "descripcion": "Elevacion controlada de las piernas con retroversion de la pelvis.",
-        "imagen": "./img/ejercicios/elevacion_piernas.jpg"
+        "imagen": "../imagenes/ejercicios/elevacion_piernas.jpg"
     },
     {
         "id_ejercicio": 33,
@@ -261,7 +261,7 @@
         "grupoMuscular": "Abdominales",
         "urlVideo": "",
         "descripcion": "Ejercicio isometrico manteniendo el cuerpo alineado sobre antebrazos y pies.",
-        "imagen": "./img/ejercicios/plancha.jpg"
+        "imagen": "../imagenes/ejercicios/plancha.jpg"
     },
     {
         "id_ejercicio": 34,
@@ -269,7 +269,7 @@
         "grupoMuscular": "Abdominales",
         "urlVideo": "",
         "descripcion": "Flexion del tronco contra la resistencia de una polea alta.",
-        "imagen": "./img/ejercicios/crunch_polea.jpg"
+        "imagen": "../imagenes/ejercicios/crunch_polea.jpg"
     },
     {
         "id_ejercicio": 35,
@@ -277,7 +277,7 @@
         "grupoMuscular": "Dorsales",
         "urlVideo": "",
         "descripcion": "Elevacion del cuerpo mediante traccion sobre una barra fija.",
-        "imagen": "./img/ejercicios/dominadas.jpg"
+        "imagen": "../imagenes/ejercicios/dominadas.jpg"
     },
     {
         "id_ejercicio": 36,
@@ -285,7 +285,7 @@
         "grupoMuscular": "Dorsales",
         "urlVideo": "",
         "descripcion": "Traccion vertical de una barra hacia el pecho mediante polea.",
-        "imagen": "./img/ejercicios/jalon_pecho.jpg"
+        "imagen": "../imagenes/ejercicios/jalon_pecho.jpg"
     },
     {
         "id_ejercicio": 37,
@@ -293,7 +293,7 @@
         "grupoMuscular": "Dorsales",
         "urlVideo": "",
         "descripcion": "Traccion unilateral de una mancuerna hacia la cadera.",
-        "imagen": "./img/ejercicios/remo_mancuerna.jpg"
+        "imagen": "../imagenes/ejercicios/remo_mancuerna.jpg"
     },
     {
         "id_ejercicio": 38,
@@ -301,6 +301,6 @@
         "grupoMuscular": "Dorsales",
         "urlVideo": "",
         "descripcion": "Descenso de los brazos desde una polea alta manteniendo los codos ligeramente flexionados.",
-        "imagen": "./img/ejercicios/pullover_polea.jpg"
+        "imagen": "../imagenes/ejercicios/pullover_polea.jpg"
     }
 ]

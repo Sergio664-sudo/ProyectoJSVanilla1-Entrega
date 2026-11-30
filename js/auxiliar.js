@@ -126,3 +126,13 @@ export function generarCookieLema(){
         generarCookie("lema", generarLema(), calcularCaducidadLema())
     }
 }
+
+//GUARDAR DATOS EN LOCAL
+export function guardarDatosEnLocal(item,texto){
+    localStorage.setItem(item,texto)
+}
+
+//RECUPERAR DATOS LOCAL
+export function recuperarDatosLocal(item){
+    return localStorage.getItem(item) ?? false
+}
