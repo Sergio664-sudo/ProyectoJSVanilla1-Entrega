@@ -1,8 +1,10 @@
 import { cargarDatosJSON,pintarCabecera,pintarFooter, generarCookieLema,recuperarCookie, filtrar } from "./auxiliar.js" 
 
-const NAVEGADOR=[{"texto":"Inicio","url":"../htmls/rutinas.html"},
+const NAVEGADOR=[
+                {"texto":"Inicio","url":"../htmls/rutinas.html"},
                 {"texto":"Rutinas","url":"../htmls/rutinas.html"},
-                {"texto":"Ejercicios","url":"../htmls/ejercicios.html"}
+                {"texto":"Ejercicios","url":"../htmls/ejercicios.html"},
+                {"texto":"Perfil","url":"../htmls/perfil.html"}
             ]
 
 onload=async()=>{
@@ -27,13 +29,17 @@ onload=async()=>{
     let ejerciciosRutina=EJERCICIOS.filter(ejercicio=>relacionesRutinas.some(rutina=>ejercicio.id_ejercicio == rutina.id_ejercicio))
     
     //FIN DE DATOS CARGADOS
+
     generarCookieLema()
     const LEMA =  recuperarCookie("lema")
     const REDES = await cargarDatosJSON("../datos/redes.json")
     document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUARIO,"../htmls/rutinas.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
-    
     document.querySelector("header").appendChild(pintarTablaEjercicios(ejerciciosRutina))
+
+    document.addEventListener("CerrarSesion",()=>{
+        crearDialogo("¿Desea salir?",cerrarSession)
+    })
 }
 
 function pintarTablaEjercicios(ejerciciosRutina){

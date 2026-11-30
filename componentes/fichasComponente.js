@@ -7,12 +7,14 @@ export class Fichas extends HTMLElement{
         this.enlace=""
         //LINK PARA EL ID
         this.campoID=""
+        //MENSAJE PARA LAS FICHAS
+        this.mensajeFichas=""
     }
 
     template(){
         const DIVPRINCIPAL = document.createElement("div")
-       
-       
+        const H1 = this.mensajeFichas
+        DIVPRINCIPAL.replaceChildren(H1)
         this.fichas.forEach(ficha => {
             const DIVCONTENEDOR=document.createElement("div")
             const DIVIMAGEN = document.createElement("div")

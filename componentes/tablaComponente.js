@@ -1,9 +1,11 @@
 export class TablaComponente extends HTMLElement{
     constructor(){
         super()
-
+        //ELEMENTOS A PINTAR
         this.listaPintar=[]
+        //CAMPO PARA FILTRAR
         this.filtro=""
+        //MENSAJE
         this.h1Mensaje=""
         
     }
@@ -17,21 +19,33 @@ export class TablaComponente extends HTMLElement{
         const INPUTFILTRO = document.createElement("input")
         INPUTFILTRO.type="text"
         INPUTFILTRO.placeholder=`FILTRAR POR ${this.filtro}.`
+        const INPUTORDENAR = document.createElement("button")
+        INPUTORDENAR.textContent = "Ordenar por nombre"
+        
         //DIV PARA LA TABLA
         const DIVTABLA = document.createElement("div")
         DIVTABLA.replaceChildren(this.pintarTabla(this.listaPintar))
+        let listaFiltrada = this.listaPintar
         INPUTFILTRO.addEventListener("input",(evento)=>{
-            let listaFiltrada=this.filtrarTabla(evento)
+            listaFiltrada=this.filtrarTabla(evento)
             let tabla = this.pintarTabla(listaFiltrada)
             DIVTABLA.replaceChildren(tabla)
         })
-        DIVFILTRO.append(H1,INPUTFILTRO)
+        INPUTORDENAR.addEventListener("click",()=>{
+            this.ordenarNombre(listaFiltrada)
+            let tabla = this.pintarTabla(listaFiltrada)
+            DIVTABLA.replaceChildren(tabla)
+        })
+        DIVFILTRO.append(H1,INPUTFILTRO,INPUTORDENAR)
         DIVPRINCIPAL.append(DIVFILTRO,DIVTABLA)
         return DIVPRINCIPAL
     }
     filtrarTabla(evento){
         return this.listaPintar.filter(elementoAPintar=>
             elementoAPintar[this.filtro].toLowerCase().includes(evento.target.value.toLowerCase()))
+    }
+    ordenarNombre(lista){
+        return lista.sort((a,b)=> a.nombre.localeCompare(b.nombre))
     }
     pintarTabla(lista){
         const TABLE = document.createElement("table")
@@ -43,12 +57,19 @@ export class TablaComponente extends HTMLElement{
             TRHEAD.appendChild(TH)
         })
         THEAD.appendChild(TRHEAD)
+        const patronImagen = /\.(jpg|jpeg|png|webp|gif|svg)$/i
         const TBODY =document.createElement("tbody")
         lista.forEach(elementoLista=>{
             const TR = document.createElement("tr")
             Object.values(elementoLista).forEach(valor=>{
                 const TD = document.createElement("td")
-                TD.textContent=valor
+                if(patronImagen.test(valor)){
+                    const IMAGENTABLA = document.createElement("img")
+                    IMAGENTABLA.src=valor
+                    TD.appendChild(IMAGENTABLA)
+                }else{
+                    TD.textContent=valor
+                }
                 TR.appendChild(TD)
             })
             TBODY.appendChild(TR)
