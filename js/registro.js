@@ -1,10 +1,10 @@
 import { cargarDatosJSON,generarCookieLema,pintarCabecera,pintarFooter, recuperarCookie} from "./auxiliar.js"
-
+import { crearDato, readDato, readDatos } from "./crud.js"
 
 onload=async()=>{
     generarCookieLema()
     const LEMA =  recuperarCookie("lema")
-    let usuarios = JSON.parse(localStorage.getItem("usuarios"))?? []
+    let usuarios = readDatos("usuarios",localStorage) ?? []
     const REDES = await cargarDatosJSON("../datos/redes.json")
     
     document.querySelector("header").appendChild(pintarCabecera(LEMA,[],null,"../htmls/login.html"))
@@ -13,8 +13,7 @@ onload=async()=>{
     document.querySelector("#registrar").addEventListener("click",(Event)=>{
         Event.preventDefault()
         if(validarDatos(usuarios)){
-            usuarios = generarUsuario(usuarios)
-            localStorage.setItem("usuarios",JSON.stringify(usuarios))
+            crearDato("usuarios",localStorage,generarUsuario(usuarios))
             window.location="../htmls/login.html"
         }
     })
@@ -24,26 +23,28 @@ function generarUsuario(usuarios){
     const NOMBRE = document.querySelector("#nombre").value
     const APELLIDOS = document.querySelector("#apellidos").value
     const USUARIONOMBRE = document.querySelector("#usuario").value.trim().toLowerCase()
-    const EMAIL = document.querySelector("#email").value
+    const EMAIL = document.querySelector("#email").value.trim().toLowerCase()
     const PASSWORD = document.querySelector("#password").value
-
+    
     let id=0;
     for (const usuario of usuarios){
         if(usuario.id_usuario>id)
             id=usuario.id_usuario
     }
     id++;
+    let hoy=new Date()
+    let fechaArray=[hoy.getFullYear(),hoy.getMonth()+1,hoy.getDate()]
+    hoy=fechaArray.join("-")
     let usuario ={ "id_usuario": id,
         "usuario": USUARIONOMBRE,
         "nombre": NOMBRE,
         "apellidos": APELLIDOS,
         "email": EMAIL,
         "contraseña": PASSWORD,
-        "fechaRegistro": new Date()
+        "fechaRegistro":hoy
     }
 
-    usuarios.push(usuario)
-    return usuarios
+    return usuario
 }
 
 function validarDatos(usuarios){
@@ -65,8 +66,8 @@ function validarDatos(usuarios){
     const PATRONEMAIL =/^[^\s@]+@[^\s@]+\.[^\s@]+$/
     let esMailValido= validarMail(PATRONEMAIL,CAJAEMAIL,usuarios)
     let esContrasenaValida =validarContraseñas(CAJAPASSWORD,CAJACONFIRMARPASSWORD)
-    let usuario = existeUsuario(CAJAUSUARIONOMBRE,usuarios)
-    console.log(usuario)
+    let usuario = readDato("usuarios",localStorage,"usuario",CAJAUSUARIONOMBRE.value.trim().toLowerCase())
+    
     if(usuario || CAJAUSUARIONOMBRE.value.trim() == ""){
         implementarErrores(CAJAUSUARIONOMBRE,"Usuario invalido")
     }
@@ -81,12 +82,13 @@ function implementarErrores(documento,texto){
     documento.placeholder=texto
 }
 
-function validarMail(patron,documento,usuarios){
+function validarMail(patron,documento){
     if(!patron.test(documento.value)){
         implementarErrores(documento,"Introduzca un email valido")
         return false
     }
-    if(usuarios.some(usuario=>usuario.email == documento.value)){
+    let existe=readDato("usuarios",localStorage,"email",documento.value.trim().toLowerCase())
+    if(existe){
         implementarErrores(documento,"Email ya registrado.")
         return false
     } 
@@ -106,9 +108,7 @@ function limpiarErrores(elementos){
      element.style.border="none"
    });
 }
-function existeUsuario(documento,usuarios){
-    return usuarios.some(usuario=>usuario.usuario == documento.value)
-}
+
 function validarNombre(documento){
     return documento.value.trim() != ""
 }

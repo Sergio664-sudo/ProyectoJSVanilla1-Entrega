@@ -22,6 +22,10 @@ export class TablaComponente extends HTMLElement{
         const INPUTORDENAR = document.createElement("button")
         INPUTORDENAR.textContent = "Ordenar por nombre"
         
+
+        if (this.listaPintar.length === 0) {
+            return DIVPRINCIPAL;
+        }   
         //DIV PARA LA TABLA
         const DIVTABLA = document.createElement("div")
         DIVTABLA.replaceChildren(this.pintarTabla(this.listaPintar))

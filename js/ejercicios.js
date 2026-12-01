@@ -1,4 +1,5 @@
-import { generarCookieLema,recuperarCookie,cargarDatosJSON,pintarCabecera,pintarFooter } from "./auxiliar.js"
+import { generarCookieLema,recuperarCookie,cargarDatosJSON,pintarCabecera,pintarFooter,crearDialogo,cerrarSession } from "./auxiliar.js"
+import { readDatos } from "./crud.js"
 
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
@@ -10,7 +11,11 @@ onload=async()=>{
     generarCookieLema()
     const LEMA= recuperarCookie("lema")
     const REDES = await cargarDatosJSON("../datos/redes.json")
-    const USUARIO = JSON.parse(sessionStorage.getItem("usuario"))
+    const USUARIO = readDatos("usuario",sessionStorage)
+    if(!USUARIO){
+        window.location.href="../htmls/login.html"
+        return null;
+    }
     const EJERCICIOS = await cargarDatosJSON("../datos/ejercicios.json")
     document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUARIO,"../htmls/rutinas.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))

@@ -58,7 +58,14 @@ export class FooterComponente extends HTMLElement{
             border-top: 2px solid var(--bronce);
             margin-top: 50px;
         }
-
+   footer-app img {
+    display: block;
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transition: 0.25s ease;
+}
         footer-app > div {
             display: flex;
             flex-direction: column;

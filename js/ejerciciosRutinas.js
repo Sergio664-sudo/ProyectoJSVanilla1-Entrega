@@ -1,4 +1,5 @@
 import { cargarDatosJSON,pintarCabecera,pintarFooter,crearDialogo,cerrarSession, generarCookieLema,recuperarCookie, filtrar } from "./auxiliar.js" 
+import { readDatos } from "./crud.js"
 
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
@@ -11,12 +12,20 @@ onload=async()=>{
     //CARGAR DATOS
 
     //DATOS DEL USUARIO
-    const USUARIO = JSON.parse(sessionStorage.getItem("usuario"))
+    const USUARIO = readDatos("usuario",sessionStorage)
+    if(!USUARIO){
+        window.location.href="../htmls/login.html"
+        return null;
+    }
     //ID DE LA RUTINA
     const parametros = new URLSearchParams(window.location.search);
     const idRutina = parametros.get("id");
     //TODAS LAS RUTINAS
     const RUTINAS = await cargarDatosJSON("../datos/rutinas.json")
+    if(RUTINAS.every(rutina=>rutina.id_rutina != idRutina)){
+        window.location.href="../htmls/rutinas.html"
+        return null;
+    }
     //FILTRAMOS Y SELECCIONAMOS LA RUTINA QUE TENEMOS Q MOSTRAR
     let rutina = RUTINAS.find(rutina=> rutina.id_rutina == idRutina)
     //CARGAMOS LAS RELACIONES DE RUTINAS Y EJERCICIOS
@@ -35,7 +44,7 @@ onload=async()=>{
     const REDES = await cargarDatosJSON("../datos/redes.json")
     document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUARIO,"../htmls/rutinas.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
-    document.querySelector("header").appendChild(pintarTablaEjercicios(ejerciciosRutina))
+    document.querySelector("main").appendChild(pintarTablaEjercicios(ejerciciosRutina))
 
     document.addEventListener("CerrarSesion",()=>{
         crearDialogo("¿Desea salir?",cerrarSession)

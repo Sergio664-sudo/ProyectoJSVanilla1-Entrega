@@ -7,13 +7,14 @@ export class PerfilFicha extends HTMLElement{
         this.nombreUsuario=""
         //CAMPO PHOTO
         this.photo=""
+        //CAMPO PARA BUSCAR USUARIO Y PODER MODIFICAR EL USUARIO
+        this.buscador=""
     }
     template(){
         const DIVPRINCIPAL = document.createElement("div")
         const DIVNOMBRE= document.createElement("div")
         const H1NOMBREUSUARIO = document.createElement("h1")
         H1NOMBREUSUARIO.textContent=`Bienvenido, ${this.perfil[this.nombreUsuario]}.`
-       
         DIVNOMBRE.appendChild(H1NOMBREUSUARIO)
         const DIVINFOCONTENEDOR = document.createElement("div") 
         if(this.photo != ""){
@@ -30,6 +31,15 @@ export class PerfilFicha extends HTMLElement{
             PARRAFO.textContent = `${clave} : ${valor}.`
             DIVINFO.appendChild(PARRAFO)
         })
+        const BOTONMODIFICARPERFIL = document.createElement("button")
+        BOTONMODIFICARPERFIL.textContent="Modifique su perfil"
+        BOTONMODIFICARPERFIL.addEventListener("click",()=>{
+            this.dispatchEvent(new CustomEvent("modificarSuPerfil",{
+                bubbles:true,
+                detail:this.buscador
+            }))
+        })
+        DIVINFO.appendChild(BOTONMODIFICARPERFIL)
         DIVINFOCONTENEDOR.appendChild(DIVINFO)
         DIVPRINCIPAL.append(DIVNOMBRE,DIVINFOCONTENEDOR)
         return DIVPRINCIPAL
@@ -44,7 +54,32 @@ estilos(){
             display: block;
             width: 100%;
         }
+        button {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 16px 24px;
+    background: #84CC16;
+    color: #141814;
+    border: 1px solid #84CC16;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
 
+button:hover {
+    background: #141814;
+    color: #84CC16;
+    box-shadow: 0 0 20px rgba(132, 204, 22, 0.2);
+}
+
+button:active {
+    transform: scale(0.98);
+}
         perfil-app * {
             box-sizing: border-box;
         }

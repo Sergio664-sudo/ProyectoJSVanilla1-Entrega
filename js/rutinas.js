@@ -1,4 +1,5 @@
-import { cargarDatosJSON,pintarCabecera,pintarFooter,filtrar,cerrarSession, crearDialogo, generarCookieLema, recuperarCookie, recuperarDatosLocal, guardarDatosEnLocal } from "./auxiliar.js"
+import { cargarDatosJSON,pintarCabecera,pintarFooter,cerrarSession, crearDialogo, generarCookieLema, recuperarCookie  } from "./auxiliar.js"
+import { borrarDato, crearDato, guardarDatos, readDato, readDatos, recuperarDatos } from "./crud.js"
 //LEMA PARA LOS COMPONENTES
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
@@ -6,33 +7,38 @@ const NAVEGADOR=[
                 {"texto":"Perfil","url":"../htmls/perfil.html"}
 ]
 onload=async()=>{
+    
     generarCookieLema()
     const LEMA= recuperarCookie("lema")
     const REDES = await cargarDatosJSON("../datos/redes.json")
-    const USUARIO = JSON.parse(sessionStorage.getItem("usuario"))
+    const USUARIO = JSON.parse(recuperarDatos("usuario",sessionStorage))
+
+    if(!USUARIO){
+        window.location.href="../htmls/login.html"
+        return null;
+    }  
     const RUTINAS = await cargarDatosJSON("../datos/rutinas.json")
     const RUTINASUSUARIOS=await cargarDatosJSON("../datos/rutinasUsuario.json")
     
     //RUTINAS DEL USUARIO
-    if(!recuperarDatosLocal(`rutina${USUARIO.id_usuario}`)){
+    if(!readDatos(`rutina${USUARIO.id_usuario}`,localStorage)){    
         let rutinasDelUsuario = RUTINASUSUARIOS.filter(rutinaUsuario=>rutinaUsuario.id_usuario == USUARIO.id_usuario)
         rutinasDelUsuario=RUTINAS.filter(rutina=>rutinasDelUsuario.some(rutinaUsuario=>rutinaUsuario.id_rutina==rutina.id_rutina))
-        guardarDatosEnLocal(`rutina${USUARIO.id_usuario}`,JSON.stringify(rutinasDelUsuario))
+        guardarDatos(`rutina${USUARIO.id_usuario}`,localStorage,JSON.stringify(rutinasDelUsuario))
     }
-    let rutinasDelUsuario = JSON.parse(recuperarDatosLocal(`rutina${USUARIO.id_usuario}`))
+    let rutinasDelUsuario = readDatos(`rutina${USUARIO.id_usuario}`,localStorage)
+   
     //RUTINAS QUE NO SON DEL USUARIO
     let rutinasNoDadoDeAlta=RUTINAS.filter(rutina=>rutinasDelUsuario.every(rutinaUsuario=>rutinaUsuario.id_rutina!=rutina.id_rutina)) 
     document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUARIO,"../htmls/rutinas.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
-    document.querySelector("#rutinas").appendChild(pintarRutinasAlta(rutinasDelUsuario,USUARIO))
-    document.querySelector("#rutinas").appendChild(pintarRutinas(rutinasNoDadoDeAlta,USUARIO))
+    pintarTodasRutinas(USUARIO,rutinasDelUsuario,rutinasNoDadoDeAlta)
 
     document.querySelectorAll("#rutinas").forEach(botoncito=>{
         botoncito.addEventListener("click",()=>{
-            rutinasDelUsuario=JSON.parse(recuperarDatosLocal(`rutina${USUARIO.id_usuario}`))
+            rutinasDelUsuario = readDatos(`rutina${USUARIO.id_usuario}`,localStorage)
             rutinasNoDadoDeAlta=RUTINAS.filter(rutina=>rutinasDelUsuario.every(rutinaUsuario=>rutinaUsuario.id_rutina!=rutina.id_rutina)) 
-            document.querySelector("#rutinas").replaceChildren(pintarRutinasAlta(rutinasDelUsuario,USUARIO))
-            document.querySelector("#rutinas").appendChild(pintarRutinas(rutinasNoDadoDeAlta,USUARIO))
+            pintarTodasRutinas(USUARIO,rutinasDelUsuario,rutinasNoDadoDeAlta)
         })        
     })
 
@@ -67,19 +73,15 @@ function pintarRutinas(rutinas,usuario){
 }
 
 function guardarRutinaLocal(ficha,usuario){
-    let rutinasGuardadas=JSON.parse(recuperarDatosLocal(`rutina${usuario.id_usuario}`))
-    if(rutinasGuardadas.some(rutina=>rutina.id_rutina == ficha.id_rutina)) return false;
-    if(rutinasGuardadas){
-        rutinasGuardadas.push(ficha)
-        guardarDatosEnLocal(`rutina${usuario.id_usuario}`,JSON.stringify(rutinasGuardadas))
-    }
+        if(readDato(`rutina${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)) return false;
+        crearDato(`rutina${usuario.id_usuario}`,localStorage,ficha)     
 }
 
 function eliminarRutinaLocal(ficha,usuario){
-    let rutinasGuardadas=JSON.parse(recuperarDatosLocal(`rutina${usuario.id_usuario}`))
-    if(rutinasGuardadas.every(rutina=>rutina.id_rutina != ficha.id_rutina)) return false;
-        if(rutinasGuardadas){
-            rutinasGuardadas=rutinasGuardadas.filter(rutina=>rutina.id_rutina != ficha.id_rutina)
-            guardarDatosEnLocal(`rutina${usuario.id_usuario}`,JSON.stringify(rutinasGuardadas))
-    }
+        if(!readDato(`rutina${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)) return false;
+        borrarDato(`rutina${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)       
+}
+function pintarTodasRutinas(USUARIO,rutinasDelUsuario,rutinasNoDadoDeAlta){
+            document.querySelector("#rutinas").replaceChildren(pintarRutinasAlta(rutinasDelUsuario,USUARIO))
+            document.querySelector("#rutinas").appendChild(pintarRutinas(rutinasNoDadoDeAlta,USUARIO))
 }
