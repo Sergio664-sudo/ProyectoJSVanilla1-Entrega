@@ -5,9 +5,11 @@
 
 main {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
-    padding: 40px 20px;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 15px;
 }
 
 .registro-container {

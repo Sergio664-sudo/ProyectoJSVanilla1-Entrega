@@ -12,6 +12,7 @@ export async function cargarDatosJSON(url) {
         }
         return await RESPONSE.json()
     }catch(error){
+        console.log(error)
         throw error;
     }
 }
@@ -37,6 +38,14 @@ export function pintarFooter(lema,redes){
     FOOTER.marca="GYM|TRACKER"
     FOOTER.delimitador="|"
     return FOOTER;
+}
+export function pintarOpiniones(opiniones,nombreEmpresa){
+    const OPINIONES = document.createElement("opiniones-app")
+    OPINIONES.opiniones=opiniones
+    OPINIONES.empresaNombre=nombreEmpresa
+    OPINIONES.campoIdentificador="nombre"
+    OPINIONES.campoOpinion="opinion"
+    return OPINIONES
 }
 
 //FUNCION FILTRAR RUTINAS PARA UN USUARIO
@@ -143,7 +152,7 @@ export function generarCookieLema(){
         generarCookie("lema", generarLema(), calcularCaducidadLema())
     }
 }
-
+//FUNCION PARA MODIFICAR EL PERFIL  LE PASAMOS UN USUARIO Y GENERA UN DIALOG CON UN FORM DENTRO
 export function modificarSuPerfil(usuario){
     const DIALOG = document.createElement("dialog")
     const FORM = document.createElement("form")
@@ -175,8 +184,8 @@ export function modificarSuPerfil(usuario){
     BOTONMODIFICAR.addEventListener("click",()=>{
         //SI AL COMPROBAR X CAMPOS ESTAN BIEN MODIFICO SI NO IMPLEMENTAMOS ERROR
         if(comprobarModificacion(usuario,FORM)){
-            const datos = Object.fromEntries(new FormData(FORM))
-            let {confirmarContraseña,...usuarioModificado}=datos
+            const datosFormularioParaCambiarUsuario = Object.fromEntries(new FormData(FORM))
+            let {confirmarContraseña,...usuarioModificado}=datosFormularioParaCambiarUsuario
             Object.entries(usuarioModificado).forEach(([campo,valor])=>{
                 if(campo=="email" || campo=="usuario"){
                     valor=valor.trim().toLowerCase()
@@ -198,12 +207,12 @@ export function modificarSuPerfil(usuario){
         DIALOG.close()
         window.location.href="../htmls/perfil.html"
     })
-
     DIALOG.append(FORM,BOTONMODIFICAR,BOTONSALIR)
     document.body.appendChild(DIALOG)
     DIALOG.showModal()
 }
-
+//VALIDACIONES PARA MODIFICAR EL PERFIL PASA IGUAL QUE AL CREAR EL USUARIO
+//NO PUEDE HABER EMAILS NI USUARIOS DUPLICADOS
 function comprobarModificacion(usuario,form){
     const datos = Object.fromEntries(new FormData(form))
     let valido=true

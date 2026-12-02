@@ -1,6 +1,6 @@
 import { cargarDatosJSON,pintarCabecera,pintarFooter,crearDialogo,cerrarSession, generarCookieLema,recuperarCookie, filtrar } from "./auxiliar.js" 
 import { readDatos } from "./crud.js"
-
+//ARRAY DE OBJETOS PARA PINTAR EL NAVEGADOR DE LA PAGINA ESTA INCRUSTADO EN EL HEADER
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
                 {"texto":"Rutinas","url":"../htmls/rutinas.html"},
@@ -22,12 +22,12 @@ onload=async()=>{
     const idRutina = parametros.get("id");
     //TODAS LAS RUTINAS
     const RUTINAS = await cargarDatosJSON("../datos/rutinas.json")
-    if(RUTINAS.every(rutina=>rutina.id_rutina != idRutina)){
+    //FILTRAMOS Y SELECCIONAMOS LA RUTINA QUE TENEMOS Q MOSTRAR
+    let rutina = RUTINAS.find(rutina=> rutina.id_rutina == idRutina)
+    if(!rutina){
         window.location.href="../htmls/rutinas.html"
         return null;
     }
-    //FILTRAMOS Y SELECCIONAMOS LA RUTINA QUE TENEMOS Q MOSTRAR
-    let rutina = RUTINAS.find(rutina=> rutina.id_rutina == idRutina)
     //CARGAMOS LAS RELACIONES DE RUTINAS Y EJERCICIOS
     const EJERCICIOSRUTINAS= await cargarDatosJSON("../datos/rutinasEjercicios.json")
     //CARGAMOS TODOS LOS EJERCICIOS
@@ -36,21 +36,23 @@ onload=async()=>{
     let relacionesRutinas = filtrar(rutina,EJERCICIOSRUTINAS,"id_rutina")
     //RECUPERAMOS LOS DATOS DE LOS EJERCICIOS DE LA RUTINA SELECCIONADA POR EL USUARIO
     let ejerciciosRutina=EJERCICIOS.filter(ejercicio=>relacionesRutinas.some(rutina=>ejercicio.id_ejercicio == rutina.id_ejercicio))
-    
     //FIN DE DATOS CARGADOS
-
+    //GENERAMOS LA COOKIE PARA EL LEMA
     generarCookieLema()
     const LEMA =  recuperarCookie("lema")
+    //REDES PARA PINTAR EL FOOTER
     const REDES = await cargarDatosJSON("../datos/redes.json")
+    //PINTAR EL FOOTER Y EL HEADER
     document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUARIO,"../htmls/rutinas.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
+    //PINTAMOS EL COMPONENTE DE LOS EJERCICIOS Q SON UNA TABLA
     document.querySelector("main").appendChild(pintarTablaEjercicios(ejerciciosRutina))
-
+    //FUNCION CERRAR SESION
     document.addEventListener("CerrarSesion",()=>{
         crearDialogo("¿Desea salir?",cerrarSession)
     })
 }
-
+//PINTAMOS LOS EJERCICIOS SIN EL ID NI LA URL (NO ESTAN EN LA BASE DE DATOS(EL JSON))
 function pintarTablaEjercicios(ejerciciosRutina){
     const LISTASINID=ejerciciosRutina.map(({id_ejercicio,urlVideo,...ejerciciosinid})=>ejerciciosinid)
     const TABLA = document.createElement("tabla-app")

@@ -1,24 +1,36 @@
-import { cargarDatosJSON,generarCookieLema,pintarCabecera,pintarFooter, recuperarCookie} from "./auxiliar.js"
-import { crearDato, readDato, readDatos } from "./crud.js"
+import { cargarDatosJSON,generarCookieLema,pintarCabecera,pintarFooter, recuperarCookie,pintarOpiniones} from "./auxiliar.js"
+import { crearDato, readDato, readDatos,guardarDatos } from "./crud.js"
 
 onload=async()=>{
+    //OPINIONES
+    const OPINIONES=await cargarDatosJSON("../datos/opinionesUsuarios.json")
+    //GENERACION DE LA COOKIE PARA PINTAR LOGO
     generarCookieLema()
     const LEMA =  recuperarCookie("lema")
-    let usuarios = readDatos("usuarios",localStorage) ?? []
+    //CARGA DE LOS USUARIOS PARA GUARDAR EN LOCALSTORAGE
+    const USUARIOSINICIALES = await cargarDatosJSON("../datos/usuarios.json")
+    //SI NO EXISTE EN EL LOCAL STORAGE  LOS DATOS LOS GUARDAMOS
+    if(!readDatos("usuarios",localStorage)){
+        guardarDatos("usuarios",localStorage,JSON.stringify(USUARIOSINICIALES))
+    }
+    //REDES PARA PINTAR EL FOOTER
     const REDES = await cargarDatosJSON("../datos/redes.json")
-    
+    //PINTAR FOOTER Y HEADER
     document.querySelector("header").appendChild(pintarCabecera(LEMA,[],null,"../htmls/login.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
-
+    document.querySelector("main").appendChild(pintarOpiniones(OPINIONES,"GYMTRACKER"))
+    //SOLO SI VALIDAR DATOS ES TRUE SE CREA EL USUARIO Y REDIRIGIMOS A LOGIN SI NO SE MUESTRAN LOS ERRORES
+    //MEDIANTE UNA FUNCION LLAMADA IMPLEMENTAR ERRORES (ESTA DENTRO DE VALIDAR DATOS)
     document.querySelector("#registrar").addEventListener("click",(Event)=>{
         Event.preventDefault()
-        if(validarDatos(usuarios)){
+        if(validarDatos()){
+            let usuarios = readDatos("usuarios",localStorage)
             crearDato("usuarios",localStorage,generarUsuario(usuarios))
             window.location="../htmls/login.html"
         }
     })
 }
-
+//GENERA EL OBJETO USUARIO PARA CREARLO Y GUARDARLO EN LOCAL STORAGE
 function generarUsuario(usuarios){
     const NOMBRE = document.querySelector("#nombre").value
     const APELLIDOS = document.querySelector("#apellidos").value
@@ -43,11 +55,10 @@ function generarUsuario(usuarios){
         "contraseña": PASSWORD,
         "fechaRegistro":hoy
     }
-
     return usuario
 }
-
-function validarDatos(usuarios){
+//VALIDA LOS DATOS EVITANDO COSAS DUPLICADAS ENTRE USUARIOS (EMAIL,NOMBREUSUARIO)
+function validarDatos(){
     const CAJANOMBRE = document.querySelector("#nombre")
     const CAJAAPELLIDOS = document.querySelector("#apellidos")
     const CAJAUSUARIONOMBRE = document.querySelector("#usuario")
@@ -63,8 +74,17 @@ function validarDatos(usuarios){
     if(!esApellidoValido){
         implementarErrores(CAJAAPELLIDOS,"Introduzca un nombre")
     }
+    let existeElMail;
     const PATRONEMAIL =/^[^\s@]+@[^\s@]+\.[^\s@]+$/
-    let esMailValido= validarMail(PATRONEMAIL,CAJAEMAIL,usuarios)
+    if(PATRONEMAIL.test(CAJAEMAIL.value.trim().toLowerCase())){
+        existeElMail=readDato("usuarios",localStorage,"email",CAJAEMAIL.value.trim().toLowerCase())
+        if(existeElMail){
+            implementarErrores(CAJAEMAIL,"Introduzca un mail valido")
+        }
+    }else{
+        existeElMail=true;
+        implementarErrores(CAJAEMAIL,"Introduzca un mail valido")
+    }
     let esContrasenaValida =validarContraseñas(CAJAPASSWORD,CAJACONFIRMARPASSWORD)
     let usuario = readDato("usuarios",localStorage,"usuario",CAJAUSUARIONOMBRE.value.trim().toLowerCase())
     
@@ -72,29 +92,16 @@ function validarDatos(usuarios){
         implementarErrores(CAJAUSUARIONOMBRE,"Usuario invalido")
     }
 
-    let valido = (esMailValido && esContrasenaValida && (!usuario&&CAJAUSUARIONOMBRE.value.trim() != "")  && esNombreValido && esApellidoValido)
+    let valido = (!existeElMail && esContrasenaValida && (!usuario&&CAJAUSUARIONOMBRE.value.trim() != "")  && esNombreValido && esApellidoValido)
 
     return valido;
 }
-
+//MOSTRAR ERRORES EN PANTALLA
 function implementarErrores(documento,texto){
     documento.style.border="solid 2px red"
     documento.placeholder=texto
 }
-
-function validarMail(patron,documento){
-    if(!patron.test(documento.value)){
-        implementarErrores(documento,"Introduzca un email valido")
-        return false
-    }
-    let existe=readDato("usuarios",localStorage,"email",documento.value.trim().toLowerCase())
-    if(existe){
-        implementarErrores(documento,"Email ya registrado.")
-        return false
-    } 
-    return true
-}
-
+//COMPARA CONTRASEÑA CON CONFIRMARCONTRASEÑA
 function validarContraseñas(documento1,documento2){
     if(documento1.value.trim() == "" || documento1.value != documento2.value){
         implementarErrores(documento1,"Las contraseñas deben coincidir")
@@ -103,12 +110,14 @@ function validarContraseñas(documento1,documento2){
     }
     return true;
 }
+//PARA LIMPIAR LOS ERRORES CADA VEZ Q HACEMOS CLICK ASI ASEGURAMOS Q SIEMPRE SE MUESTREN
+//LAS COSAS ERRONEAS 
 function limpiarErrores(elementos){
    elementos.forEach(element => {
      element.style.border="none"
    });
 }
-
+//Q NO SEA UN NOOMBRE O APPELLDIO EN BLANCO
 function validarNombre(documento){
     return documento.value.trim() != ""
 }

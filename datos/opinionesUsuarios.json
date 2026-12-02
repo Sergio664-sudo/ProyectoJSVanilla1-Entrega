@@ -1,0 +1,42 @@
+[
+    {
+        "id_usuario": 1,
+        "nombre": "Alejandro",
+        "opinion": "GymTracker me ha ayudado a organizar mis entrenamientos y a mantener la constancia."
+    },
+    {
+        "id_usuario": 3,
+        "nombre": "Daniel",
+        "opinion": "He descubierto nuevos ejercicios que ahora forman parte de mis entrenamientos."
+    },
+    {
+        "id_usuario": 4,
+        "nombre": "Marta",
+        "opinion": "Una aplicación sencilla e intuitiva para organizar mi semana de entrenamiento."
+    },
+    {
+        "id_usuario": 6,
+        "nombre": "Laura",
+        "opinion": "Me encanta tener todas mis rutinas organizadas en un mismo lugar."
+    },
+    {
+        "id_usuario": 8,
+        "nombre": "Sara",
+        "opinion": "GymTracker me ha dado la motivación que necesitaba para empezar a entrenar."
+    },
+    {
+        "id_usuario": 10,
+        "nombre": "Elena",
+        "opinion": "Encontrar ejercicios para cada grupo muscular nunca había sido tan sencillo."
+    },
+    {
+        "id_usuario": 11,
+        "nombre": "Javier",
+        "opinion": "Ahora dedico menos tiempo a planificar y más tiempo a entrenar."
+    },
+    {
+        "id_usuario": 13,
+        "nombre": "Marcos",
+        "opinion": "El diseño y la facilidad de uso hacen que organizar mis entrenamientos sea mucho más cómodo."
+    }
+]

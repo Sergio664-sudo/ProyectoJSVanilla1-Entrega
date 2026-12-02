@@ -17,7 +17,7 @@ export function crearDato(item,almacen,elemento){
     guardarDatos(item,almacen,JSON.stringify(datos))
     return true;
 }
-//READ 1 elemento
+//READ filtro de un elemento
 export function readDato(item,almacen,atributoParaFiltro,valorParaFiltro){
     let datos = readDatos(item,almacen)
     if(!datos){
