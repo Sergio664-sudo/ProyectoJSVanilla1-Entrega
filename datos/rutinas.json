@@ -5,7 +5,8 @@
         "descripcion": "División de entrenamiento en empuje, tirón y piernas.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 6,
-        "imagen": "../imagenes/rutinas/rutina01.jpg"
+        "imagen": "../imagenes/rutinas/rutina01.jpg",
+        "creador": null
     },
     {
         "id_rutina": 2,
@@ -13,7 +14,8 @@
         "descripcion": "Entrenamiento de cuerpo completo en cada sesión.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina02.jpg"
+        "imagen": "../imagenes/rutinas/rutina02.jpg",
+        "creador": null
     },
     {
         "id_rutina": 3,
@@ -21,7 +23,8 @@
         "descripcion": "Entrenamiento dividido por grupos musculares.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 5,
-        "imagen": "../imagenes/rutinas/rutina03.jpg"
+        "imagen": "../imagenes/rutinas/rutina03.jpg",
+        "creador": null
     },
     {
         "id_rutina": 4,
@@ -29,7 +32,8 @@
         "descripcion": "División en pecho y espalda, hombros y brazos, y piernas.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 6,
-        "imagen": "../imagenes/rutinas/rutina04.jpg"
+        "imagen": "../imagenes/rutinas/rutina04.jpg",
+        "creador": null
     },
     {
         "id_rutina": 5,
@@ -37,7 +41,8 @@
         "descripcion": "Alternancia de sesiones de torso y tren inferior.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina05.jpg"
+        "imagen": "../imagenes/rutinas/rutina05.jpg",
+        "creador": null
     },
     {
         "id_rutina": 6,
@@ -45,7 +50,8 @@
         "descripcion": "Entrenamiento de fuerza basado en movimientos compuestos.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina06.jpg"
+        "imagen": "../imagenes/rutinas/rutina06.jpg",
+        "creador": null
     },
     {
         "id_rutina": 7,
@@ -53,7 +59,8 @@
         "descripcion": "Entrenamiento orientado al desarrollo muscular.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina07.jpg"
+        "imagen": "../imagenes/rutinas/rutina07.jpg",
+        "creador": null
     },
     {
         "id_rutina": 8,
@@ -61,7 +68,8 @@
         "descripcion": "Rutina de cuerpo completo para principiantes.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina08.jpg"
+        "imagen": "../imagenes/rutinas/rutina08.jpg",
+        "creador": null
     },
     {
         "id_rutina": 9,
@@ -69,7 +77,8 @@
         "descripcion": "Alternancia de movimientos de empuje y tirón.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina09.jpg"
+        "imagen": "../imagenes/rutinas/rutina09.jpg",
+        "creador": null
     },
     {
         "id_rutina": 10,
@@ -77,7 +86,8 @@
         "descripcion": "Entrenamiento con énfasis en el tren inferior.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina10.jpg"
+        "imagen": "../imagenes/rutinas/rutina10.jpg",
+        "creador": null
     },
     {
         "id_rutina": 11,
@@ -85,7 +95,8 @@
         "descripcion": "Combinación de sesiones de fuerza y volumen.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 5,
-        "imagen": "../imagenes/rutinas/rutina01.jpg"
+        "imagen": "../imagenes/rutinas/rutina01.jpg",
+        "creador": null
     },
     {
         "id_rutina": 12,
@@ -93,7 +104,8 @@
         "descripcion": "Circuitos de ejercicios funcionales de cuerpo completo.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina02.jpg"
+        "imagen": "../imagenes/rutinas/rutina02.jpg",
+        "creador": null
     },
     {
         "id_rutina": 13,
@@ -101,7 +113,8 @@
         "descripcion": "Rutina con énfasis en el desarrollo del torso.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina03.jpg"
+        "imagen": "../imagenes/rutinas/rutina03.jpg",
+        "creador": null
     },
     {
         "id_rutina": 14,
@@ -109,7 +122,8 @@
         "descripcion": "Entrenamiento con el peso corporal.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina04.jpg"
+        "imagen": "../imagenes/rutinas/rutina04.jpg",
+        "creador": null
     },
     {
         "id_rutina": 15,
@@ -117,7 +131,8 @@
         "descripcion": "Sesiones orientadas a mejorar la resistencia muscular.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina05.jpg"
+        "imagen": "../imagenes/rutinas/rutina05.jpg",
+        "creador": null
     },
     {
         "id_rutina": 16,
@@ -125,7 +140,8 @@
         "descripcion": "División de empuje, tirón y piernas en tres sesiones.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina06.jpg"
+        "imagen": "../imagenes/rutinas/rutina06.jpg",
+        "creador": null
     },
     {
         "id_rutina": 17,
@@ -133,7 +149,8 @@
         "descripcion": "Rutina con énfasis en glúteos y piernas.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina07.jpg"
+        "imagen": "../imagenes/rutinas/rutina07.jpg",
+        "creador": null
     },
     {
         "id_rutina": 18,
@@ -141,7 +158,8 @@
         "descripcion": "Combinación de movilidad articular y ejercicios de fuerza.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina08.jpg"
+        "imagen": "../imagenes/rutinas/rutina08.jpg",
+        "creador": null
     },
     {
         "id_rutina": 19,
@@ -149,7 +167,8 @@
         "descripcion": "Combinación de fuerza en básicos e hipertrofia.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina09.jpg"
+        "imagen": "../imagenes/rutinas/rutina09.jpg",
+        "creador": null
     },
     {
         "id_rutina": 20,
@@ -157,7 +176,8 @@
         "descripcion": "Entrenamiento con prioridad en el tren superior.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina10.jpg"
+        "imagen": "../imagenes/rutinas/rutina10.jpg",
+        "creador": null
     },
     {
         "id_rutina": 21,
@@ -165,7 +185,8 @@
         "descripcion": "Entrenamiento de cuerpo completo con mancuernas.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina01.jpg"
+        "imagen": "../imagenes/rutinas/rutina01.jpg",
+        "creador": null
     },
     {
         "id_rutina": 22,
@@ -173,7 +194,8 @@
         "descripcion": "Rutina centrada en los patrones básicos de movimiento.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina02.jpg"
+        "imagen": "../imagenes/rutinas/rutina02.jpg",
+        "creador": null
     },
     {
         "id_rutina": 23,
@@ -181,7 +203,8 @@
         "descripcion": "División de torso y piernas con mayor frecuencia.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina03.jpg"
+        "imagen": "../imagenes/rutinas/rutina03.jpg",
+        "creador": null
     },
     {
         "id_rutina": 24,
@@ -189,7 +212,8 @@
         "descripcion": "Rutina con peso corporal y material básico.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina04.jpg"
+        "imagen": "../imagenes/rutinas/rutina04.jpg",
+        "creador": null
     },
     {
         "id_rutina": 25,
@@ -197,7 +221,8 @@
         "descripcion": "División con prioridad en pecho y espalda.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina05.jpg"
+        "imagen": "../imagenes/rutinas/rutina05.jpg",
+        "creador": null
     },
     {
         "id_rutina": 26,
@@ -205,7 +230,8 @@
         "descripcion": "Sesiones de fuerza y resistencia general.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina06.jpg"
+        "imagen": "../imagenes/rutinas/rutina06.jpg",
+        "creador": null
     },
     {
         "id_rutina": 27,
@@ -213,7 +239,8 @@
         "descripcion": "Rutina con trabajo adicional de bíceps y tríceps.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina07.jpg"
+        "imagen": "../imagenes/rutinas/rutina07.jpg",
+        "creador": null
     },
     {
         "id_rutina": 28,
@@ -221,7 +248,8 @@
         "descripcion": "Entrenamiento con prioridad en sentadilla y bisagra de cadera.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina08.jpg"
+        "imagen": "../imagenes/rutinas/rutina08.jpg",
+        "creador": null
     },
     {
         "id_rutina": 29,
@@ -229,7 +257,8 @@
         "descripcion": "Sesiones breves de cuerpo completo.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina09.jpg"
+        "imagen": "../imagenes/rutinas/rutina09.jpg",
+        "creador": null
     },
     {
         "id_rutina": 30,
@@ -237,7 +266,8 @@
         "descripcion": "División de empuje, tirón y piernas de alta frecuencia.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 6,
-        "imagen": "../imagenes/rutinas/rutina10.jpg"
+        "imagen": "../imagenes/rutinas/rutina10.jpg",
+        "creador": null
     },
     {
         "id_rutina": 31,
@@ -245,7 +275,8 @@
         "descripcion": "Distribución equilibrada del trabajo muscular.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina01.jpg"
+        "imagen": "../imagenes/rutinas/rutina01.jpg",
+        "creador": null
     },
     {
         "id_rutina": 32,
@@ -253,7 +284,8 @@
         "descripcion": "Progresiones de ejercicios con peso corporal.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina02.jpg"
+        "imagen": "../imagenes/rutinas/rutina02.jpg",
+        "creador": null
     },
     {
         "id_rutina": 33,
@@ -261,7 +293,8 @@
         "descripcion": "Rutina con prioridad en espalda y hombros.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina03.jpg"
+        "imagen": "../imagenes/rutinas/rutina03.jpg",
+        "creador": null
     },
     {
         "id_rutina": 34,
@@ -269,7 +302,8 @@
         "descripcion": "Entrenamiento de fuerza utilizando mancuernas.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina04.jpg"
+        "imagen": "../imagenes/rutinas/rutina04.jpg",
+        "creador": null
     },
     {
         "id_rutina": 35,
@@ -277,7 +311,8 @@
         "descripcion": "Circuitos orientados a la resistencia muscular.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina05.jpg"
+        "imagen": "../imagenes/rutinas/rutina05.jpg",
+        "creador": null
     },
     {
         "id_rutina": 36,
@@ -285,7 +320,8 @@
         "descripcion": "Alternancia de torso y piernas en tres sesiones semanales.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina06.jpg"
+        "imagen": "../imagenes/rutinas/rutina06.jpg",
+        "creador": null
     },
     {
         "id_rutina": 37,
@@ -293,7 +329,8 @@
         "descripcion": "Entrenamiento orientado al desarrollo del tren inferior.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 4,
-        "imagen": "../imagenes/rutinas/rutina07.jpg"
+        "imagen": "../imagenes/rutinas/rutina07.jpg",
+        "creador": null
     },
     {
         "id_rutina": 38,
@@ -301,7 +338,8 @@
         "descripcion": "Rutina de cuerpo completo para nivel intermedio.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina08.jpg"
+        "imagen": "../imagenes/rutinas/rutina08.jpg",
+        "creador": null
     },
     {
         "id_rutina": 39,
@@ -309,7 +347,8 @@
         "descripcion": "Ejercicios de fuerza basados en patrones funcionales.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 3,
-        "imagen": "../imagenes/rutinas/rutina09.jpg"
+        "imagen": "../imagenes/rutinas/rutina09.jpg",
+        "creador": null
     },
     {
         "id_rutina": 40,
@@ -317,6 +356,7 @@
         "descripcion": "División muscular tradicional con cinco sesiones.",
         "fechaCreacion": "2026-11-26",
         "diasSemana": 5,
-        "imagen": "../imagenes/rutinas/rutina10.jpg"
+        "imagen": "../imagenes/rutinas/rutina10.jpg",
+        "creador": null
     }
 ]

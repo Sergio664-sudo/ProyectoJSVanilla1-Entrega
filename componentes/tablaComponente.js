@@ -69,7 +69,6 @@ export class TablaComponente extends HTMLElement{
                 const TD = document.createElement("td")
                 if(patronImagen.test(valor)){
                     const IMAGENTABLA = document.createElement("img")
-                    console.log(valor)
                     IMAGENTABLA.src=valor
                     TD.appendChild(IMAGENTABLA)
                 }else{

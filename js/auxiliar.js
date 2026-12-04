@@ -50,7 +50,7 @@ export function pintarOpiniones(opiniones,nombreEmpresa){
 
 //FUNCION FILTRAR RUTINAS PARA UN USUARIO
 export function filtrar(objeto,lista,filtro){
-    return lista.filter(elementoLista=> elementoLista[filtro] === objeto[filtro])
+    return lista.filter(elementoLista=> elementoLista[filtro] == objeto[filtro])
 }
 
 //CERRAR SESION Y ELIMINAR EL SESSION STORAGE

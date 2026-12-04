@@ -1,0 +1,227 @@
+/* CONTENEDOR PRINCIPAL */
+
+.crear-rutina {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    color: #E8EAE6;
+}
+
+/* CABECERA */
+
+.cabecera-rutina {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.cabecera-rutina h1 {
+    color: #C9A45C;
+    font-size: 2rem;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.cabecera-rutina p {
+    color: #A0A69D;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+}
+
+.cabecera-rutina::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 2px;
+    background: #C9A45C;
+    margin: 20px auto;
+}
+
+/* FORMULARIO */
+
+#formRutina {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#formRutina fieldset {
+    background: #141814;
+    border: 1px solid #C9A45C;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 0;
+    min-width: 0;
+}
+
+#formRutina legend {
+    color: #C9A45C;
+    background: transparent;
+    padding: 0 12px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* DISTRIBUCION DE LOS CAMPOS */
+
+#formRutina fieldset:first-of-type {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+#formRutina .campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* NOMBRE Y DESCRIPCION A ANCHO COMPLETO */
+
+#formRutina .campo:nth-child(1),
+#formRutina .campo:nth-child(2) {
+    grid-column: 1 / -1;
+}
+
+/* ETIQUETAS */
+
+#formRutina .campo label {
+    color: #C9A45C;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* INPUTS Y TEXTAREA */
+
+#formRutina .campo input,
+#formRutina .campo textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background: #080908;
+    border: 1px solid #514633;
+    border-radius: 7px;
+    color: #E8EAE6;
+    padding: 14px 16px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#formRutina .campo input:focus,
+#formRutina .campo textarea:focus {
+    border-color: #C9A45C;
+    box-shadow: 0 0 8px rgba(201, 164, 92, 0.15);
+}
+
+#formRutina .campo input::placeholder,
+#formRutina .campo textarea::placeholder {
+    color: #747B72;
+}
+
+#formRutina .campo textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* CONTENEDOR DEL SELECTOR */
+
+#contenedorSelector {
+    width: 100%;
+    min-width: 0;
+}
+
+#contenedorSelector selector-app > div {
+    padding: 0;
+}
+
+/* BOTONES DEL FORMULARIO */
+
+.acciones-rutina {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.boton-cancelar,
+.boton-crear {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    min-width: 160px;
+    padding: 15px 25px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* CANCELAR */
+
+.boton-cancelar {
+    background: transparent;
+    border: 1px solid #C9A45C;
+    color: #C9A45C;
+}
+
+.boton-cancelar:hover {
+    background: #C9A45C;
+    color: #141814;
+}
+
+/* CREAR RUTINA */
+
+.boton-crear {
+    background: #84CC16;
+    border: 1px solid #84CC16;
+    color: #141814;
+}
+
+.boton-crear:hover {
+    background: #A3E635;
+    border-color: #A3E635;
+    box-shadow: 0 0 15px rgba(132, 204, 22, 0.25);
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .crear-rutina {
+        width: 95%;
+        margin: 25px auto;
+    }
+
+    .cabecera-rutina h1 {
+        font-size: 1.5rem;
+    }
+
+    #formRutina fieldset {
+        padding: 15px;
+    }
+
+    #formRutina fieldset:first-of-type {
+        grid-template-columns: 1fr;
+    }
+
+    .acciones-rutina {
+        flex-direction: column-reverse;
+    }
+
+    .boton-cancelar,
+    .boton-crear {
+        width: 100%;
+    }
+}

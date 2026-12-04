@@ -3,6 +3,7 @@ import { borrarDato, crearDato, guardarDatos, readDato, readDatos, recuperarDato
 //ARRAY DE OBJETOS PARA PINTAR EL NAVEGADOR DE LA PAGINA ESTA INCRUSTADO EN EL HEADER
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
+                {"texto":"Crear Rutina","url":"../htmls/crearRutina.html"},
                 {"texto":"Ejercicios","url":"../htmls/ejercicios.html"},
                 {"texto":"Perfil","url":"../htmls/perfil.html"}
 ]
@@ -18,20 +19,40 @@ onload=async()=>{
         return null;
     }  
     //CARGAMOS LAS RUTINAS Y LAS RUTINAS DEL USUARIO (SOLO SIRVE PARA RELACIONAR RUTINAS CON USUARIO ACTUALMENTE (TABLA INTERMEDIA N,M))
-    const RUTINAS = await cargarDatosJSON("../datos/rutinas.json")
-    const RUTINASUSUARIOS=await cargarDatosJSON("../datos/rutinasUsuario.json")
-    
-    //RUTINAS DEL USUARIO (SI EXISTEN NO LAS GUARDAMOS EN LOCAL)
-    if(!readDatos(`rutina${USUARIO.id_usuario}`,localStorage)){    
-        let rutinasDelUsuario = RUTINASUSUARIOS.filter(rutinaUsuario=>rutinaUsuario.id_usuario == USUARIO.id_usuario)
-        rutinasDelUsuario=RUTINAS.filter(rutina=>rutinasDelUsuario.some(rutinaUsuario=>rutinaUsuario.id_rutina==rutina.id_rutina))
-        guardarDatos(`rutina${USUARIO.id_usuario}`,localStorage,JSON.stringify(rutinasDelUsuario))
+    if(!readDatos("rutinas",localStorage)){
+        const RUTINAS = await cargarDatosJSON("../datos/rutinas.json")
+        guardarDatos("rutinas",localStorage,JSON.stringify(RUTINAS))
+    }
+    const RUTINAS = readDatos(`rutinas`,localStorage)
+    if(!readDatos("rutinasUsuario",localStorage)){
+        const RUTINASUSUARIOS=await cargarDatosJSON("../datos/rutinasUsuario.json")
+        guardarDatos("rutinasUsuario",localStorage,JSON.stringify(RUTINASUSUARIOS))
+    }
+    const RUTINASUSUARIOS = readDatos(`rutinasUsuario`,localStorage)
+    //CARGAR TODOS LOS EJERCICIOS EN LOCAL Y LA REALCACION DE EJERCICIOS Y RUTINAS
+    if(!readDatos("ejercicios",localStorage)){
+        const EJERCICIOS = await cargarDatosJSON("../datos/ejercicios.json")
+        guardarDatos("ejercicios",localStorage,JSON.stringify(EJERCICIOS))
+    }
+    if(!readDatos("ejerciciosRutinas",localStorage)){
+        const EJERCICIOSRUTINAS= await cargarDatosJSON("../datos/rutinasEjercicios.json")
+        guardarDatos("ejerciciosRutinas",localStorage,JSON.stringify(EJERCICIOSRUTINAS))
     }
     //RECUPERAMOS SUS RUTINAS
-    let rutinasDelUsuario = readDatos(`rutina${USUARIO.id_usuario}`,localStorage)
-   
+    if(!readDatos(`rutinasUsuario${USUARIO.id_usuario}`,localStorage)){
+        let rutinasDelUsuario = RUTINASUSUARIOS.filter(rutinasUsuario =>
+            rutinasUsuario.id_usuario == USUARIO.id_usuario
+        )
+        rutinasDelUsuario = RUTINAS.filter(rutina =>
+            rutinasDelUsuario.some(rutinasUsuario =>
+                rutinasUsuario.id_rutina == rutina.id_rutina
+            )
+        )
+        guardarDatos(`rutinasUsuario${USUARIO.id_usuario}`,localStorage,JSON.stringify(rutinasDelUsuario))
+    }
+    let rutinasDelUsuario = readDatos(`rutinasUsuario${USUARIO.id_usuario}`,localStorage)
     //RUTINAS QUE NO SON DEL USUARIO
-    let rutinasNoDadoDeAlta=RUTINAS.filter(rutina=>rutinasDelUsuario.every(rutinaUsuario=>rutinaUsuario.id_rutina!=rutina.id_rutina)) 
+    let rutinasNoDadoDeAlta=RUTINAS.filter(rutina=>rutinasDelUsuario.every(rutinasUsuario=>rutinasUsuario.id_rutina!=rutina.id_rutina)) 
     //FOOTER HEADER
     document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUARIO,"../htmls/rutinas.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
@@ -40,8 +61,8 @@ onload=async()=>{
     //AGREGAR O DAR DE BAJA DEPENDE DEL BOTON
     document.querySelectorAll("#rutinas").forEach(botoncito=>{
         botoncito.addEventListener("click",()=>{
-            rutinasDelUsuario = readDatos(`rutina${USUARIO.id_usuario}`,localStorage)
-            rutinasNoDadoDeAlta=RUTINAS.filter(rutina=>rutinasDelUsuario.every(rutinaUsuario=>rutinaUsuario.id_rutina!=rutina.id_rutina)) 
+            rutinasDelUsuario = readDatos(`rutinasUsuario${USUARIO.id_usuario}`,localStorage)
+            rutinasNoDadoDeAlta=RUTINAS.filter(rutina=>rutinasDelUsuario.every(rutinasUsuario=>rutinasUsuario.id_rutina!=rutina.id_rutina)) 
             pintarTodasRutinas(USUARIO,rutinasDelUsuario,rutinasNoDadoDeAlta)
         })        
     })
@@ -79,13 +100,13 @@ function pintarRutinas(rutinas,usuario){
 }
 //DAR DE ALTA FUNCION
 function guardarRutinaLocal(ficha,usuario){
-        if(readDato(`rutina${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)) return false;
-        crearDato(`rutina${usuario.id_usuario}`,localStorage,ficha)     
+        if(readDato(`rutinasUsuario${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)) return false;
+        crearDato(`rutinasUsuario${usuario.id_usuario}`,localStorage,ficha)     
 }
 //DAR DE BAJA FUNCION
 function eliminarRutinaLocal(ficha,usuario){
-        if(!readDato(`rutina${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)) return false;
-        borrarDato(`rutina${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)       
+        if(!readDato(`rutinasUsuario${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)) return false;
+        borrarDato(`rutinasUsuario${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)       
 }
 //PINTAR AMBAS RUTINAS ALTA Y NO MATRICULADO
 function pintarTodasRutinas(USUARIO,rutinasDelUsuario,rutinasNoDadoDeAlta){

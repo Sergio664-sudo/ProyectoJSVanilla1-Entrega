@@ -1,8 +1,9 @@
 import { generarCookieLema,recuperarCookie,cargarDatosJSON,pintarCabecera,pintarFooter,crearDialogo,cerrarSession } from "./auxiliar.js"
-import { readDatos } from "./crud.js"
+import { readDatos, recuperarDatos } from "./crud.js"
 //ARRAY DE OBJETOS PARA PINTAR EL NAVEGADOR DE LA PAGINA ESTA INCRUSTADO EN EL HEADER
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
+                {"texto":"Crear Rutina","url":"../htmls/crearRutina.html"},
                 {"texto":"Rutinas","url":"../htmls/rutinas.html"},
                 {"texto":"Perfil","url":"../htmls/perfil.html"}
             ]
@@ -22,7 +23,8 @@ onload=async()=>{
     const REDES = await cargarDatosJSON("../datos/redes.json")
     
     //CARGA DE LOS EJERCICIOS
-    const EJERCICIOS = await cargarDatosJSON("../datos/ejercicios.json")
+    const EJERCICIOS = JSON.parse(recuperarDatos("ejercicios",localStorage))
+    
     //PINTAR FOOTER Y HEADER
     document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUARIO,"../htmls/rutinas.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))

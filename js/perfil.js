@@ -3,6 +3,7 @@ import { readDato, readDatos } from "./crud.js"
 //ARRAY DE OBJETOS PARA PINTAR EL NAVEGADOR DE LA PAGINA ESTA INCRUSTADO EN EL HEADER
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
+                {"texto":"Crear Rutina","url":"../htmls/crearRutina.html"},
                 {"texto":"Rutinas","url":"../htmls/rutinas.html"},
                 {"texto":"Ejercicios","url":"../htmls/ejercicios.html"}
             ]

@@ -1,8 +1,9 @@
 import { cargarDatosJSON,pintarCabecera,pintarFooter,crearDialogo,cerrarSession, generarCookieLema,recuperarCookie, filtrar } from "./auxiliar.js" 
-import { readDatos } from "./crud.js"
+import { readDatos,guardarDatos} from "./crud.js"
 //ARRAY DE OBJETOS PARA PINTAR EL NAVEGADOR DE LA PAGINA ESTA INCRUSTADO EN EL HEADER
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
+                {"texto":"Crear Rutina","url":"../htmls/crearRutina.html"},
                 {"texto":"Rutinas","url":"../htmls/rutinas.html"},
                 {"texto":"Ejercicios","url":"../htmls/ejercicios.html"},
                 {"texto":"Perfil","url":"../htmls/perfil.html"}
@@ -10,7 +11,6 @@ const NAVEGADOR=[
 
 onload=async()=>{
     //CARGAR DATOS
-
     //DATOS DEL USUARIO
     const USUARIO = readDatos("usuario",sessionStorage)
     if(!USUARIO){
@@ -21,7 +21,7 @@ onload=async()=>{
     const parametros = new URLSearchParams(window.location.search);
     const idRutina = parametros.get("id");
     //TODAS LAS RUTINAS
-    const RUTINAS = await cargarDatosJSON("../datos/rutinas.json")
+    const RUTINAS = readDatos("rutinas",localStorage)
     //FILTRAMOS Y SELECCIONAMOS LA RUTINA QUE TENEMOS Q MOSTRAR
     let rutina = RUTINAS.find(rutina=> rutina.id_rutina == idRutina)
     if(!rutina){
@@ -29,13 +29,23 @@ onload=async()=>{
         return null;
     }
     //CARGAMOS LAS RELACIONES DE RUTINAS Y EJERCICIOS
-    const EJERCICIOSRUTINAS= await cargarDatosJSON("../datos/rutinasEjercicios.json")
+    const EJERCICIOSRUTINAS= readDatos("ejerciciosRutinas",localStorage)
     //CARGAMOS TODOS LOS EJERCICIOS
-    const EJERCICIOS = await cargarDatosJSON("../datos/ejercicios.json")
+    const EJERCICIOS = readDatos("ejercicios",localStorage)
     //FILTRAMOS PARA RECUPERAR LOS ID_EJERCICIO DE LA RUTINA QUE NOS INTERESA
     let relacionesRutinas = filtrar(rutina,EJERCICIOSRUTINAS,"id_rutina")
     //RECUPERAMOS LOS DATOS DE LOS EJERCICIOS DE LA RUTINA SELECCIONADA POR EL USUARIO
-    let ejerciciosRutina=EJERCICIOS.filter(ejercicio=>relacionesRutinas.some(rutina=>ejercicio.id_ejercicio == rutina.id_ejercicio))
+    let ejerciciosRutina;
+    if(rutina.creador){
+        if(!readDatos(`ejerciciosRutina${rutina.id_rutina}`,localStorage)){    
+            ejerciciosRutina = EJERCICIOS.filter(ejercicio=>relacionesRutinas.some(rutina=>ejercicio.id_ejercicio == rutina.id_ejercicio))
+            guardarDatos(`ejerciciosRutina${rutina.id_rutina}`,localStorage,JSON.stringify(ejerciciosRutina))
+        }else{
+            ejerciciosRutina=readDatos(`ejerciciosRutina${rutina.id_rutina}`,localStorage)
+        }
+    }else{
+        ejerciciosRutina=EJERCICIOS.filter(ejercicio=>relacionesRutinas.some(rutina=>ejercicio.id_ejercicio == rutina.id_ejercicio))
+    }
     //FIN DE DATOS CARGADOS
     //GENERAMOS LA COOKIE PARA EL LEMA
     generarCookieLema()
