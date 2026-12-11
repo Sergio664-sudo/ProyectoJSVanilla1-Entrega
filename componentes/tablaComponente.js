@@ -7,7 +7,6 @@ export class TablaComponente extends HTMLElement{
         this.filtro=""
         //MENSAJE
         this.h1Mensaje=""
-        
     }
     template(){
         //DIV PRINCIPIPAL Y DIV A DEVOLVER
@@ -21,8 +20,6 @@ export class TablaComponente extends HTMLElement{
         INPUTFILTRO.placeholder=`FILTRAR POR ${this.filtro}.`
         const INPUTORDENAR = document.createElement("button")
         INPUTORDENAR.textContent = "Ordenar por nombre"
-        
-
         if (this.listaPintar.length === 0) {
             return DIVPRINCIPAL;
         }   
@@ -397,6 +394,16 @@ estilos(){
 
     connectedCallback(){
         this.replaceChildren(this.estilos(),this.template())
+    }
+    
+    static get observedAttributes(){
+        return ['']
+    }
+
+    attributeChangedCallback(name,oldValue,newValue){
+    /*    if(name=="" && oldValue != newValue){
+            this.replaceChildren(this.estilos(),this.template())
+        }*/
     }
 }
 customElements.define("tabla-app",TablaComponente)

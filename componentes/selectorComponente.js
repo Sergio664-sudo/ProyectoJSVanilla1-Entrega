@@ -11,6 +11,7 @@ export class SelectorComponente extends HTMLElement{
         this.parametroIdentificador=""
     }
     template(){
+      this.setAttribute("longitud-disponibles",this.listaDisponibles.length)
       let LISTADISPONIBLESFILTRADA = this.listaDisponibles  
       let LISTASELECCIONADOSFILTRADA = this.listaSeleccionados
       const DIVPRINCIPAL = document.createElement("div")

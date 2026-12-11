@@ -36,17 +36,16 @@ onload=async()=>{
     let relacionesRutinas = filtrar(rutina,EJERCICIOSRUTINAS,"id_rutina")
     //RECUPERAMOS LOS DATOS DE LOS EJERCICIOS DE LA RUTINA SELECCIONADA POR EL USUARIO
     let ejerciciosRutina;
-    if(rutina.creador){
         if(!readDatos(`ejerciciosRutina${rutina.id_rutina}`,localStorage)){    
             ejerciciosRutina = EJERCICIOS.filter(ejercicio=>relacionesRutinas.some(rutina=>ejercicio.id_ejercicio == rutina.id_ejercicio))
             guardarDatos(`ejerciciosRutina${rutina.id_rutina}`,localStorage,JSON.stringify(ejerciciosRutina))
         }else{
             ejerciciosRutina=readDatos(`ejerciciosRutina${rutina.id_rutina}`,localStorage)
         }
-    }else{
-        ejerciciosRutina=EJERCICIOS.filter(ejercicio=>relacionesRutinas.some(rutina=>ejercicio.id_ejercicio == rutina.id_ejercicio))
-    }
+    
     //FIN DE DATOS CARGADOS
+
+    
     //GENERAMOS LA COOKIE PARA EL LEMA
     generarCookieLema()
     const LEMA =  recuperarCookie("lema")
@@ -57,6 +56,11 @@ onload=async()=>{
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
     //PINTAMOS EL COMPONENTE DE LOS EJERCICIOS Q SON UNA TABLA
     document.querySelector("main").appendChild(pintarTablaEjercicios(ejerciciosRutina))
+    
+    if(comprobarSiEsMiRutina(rutina,USUARIO)){
+        document.querySelector("main").appendChild(editarRutina(idRutina))
+    }
+
     //FUNCION CERRAR SESION
     document.addEventListener("CerrarSesion",()=>{
         crearDialogo("¿Desea salir?",cerrarSession)
@@ -72,3 +76,15 @@ function pintarTablaEjercicios(ejerciciosRutina){
     return TABLA
 }
 
+//COMPROBAR RUTINA 
+function comprobarSiEsMiRutina(rutina,usuario){
+    return rutina.creador == usuario.id_usuario
+}
+//EDITAR RUTINA
+function editarRutina(idRutina){
+    const BOTONEDITAR=document.createElement("button")
+    BOTONEDITAR.textContent="EDITAR TU RUTINA"
+    BOTONEDITAR.classList="mi-rutina"
+    BOTONEDITAR.addEventListener("click",()=>window.location.href=`editarRutina.html?id=${idRutina}`)
+    return BOTONEDITAR
+}

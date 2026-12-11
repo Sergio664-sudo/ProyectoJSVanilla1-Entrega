@@ -79,3 +79,51 @@ dialog button:hover {
     background: #C9A45C;
     color: #000000;
 }
+.mi-rutina {
+    display: block;
+    margin: 0 max(3%, calc((100% - 1350px) / 2)) 30px auto;
+    padding: 0 24px;
+    height: 48px;
+    background: var(--verde);
+    color: #10150b;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.mi-rutina:hover {
+    background: #a3e635;
+    transform: translateY(-2px);
+}
+
+.mi-rutina:active {
+    transform: scale(0.97);
+}
+.boton-guardar {
+    display: block;
+    margin: 24px auto;
+    padding: 14px 32px;
+    background-color: #141814;
+    color: #C9A45C;
+    border: 1px solid #C9A45C;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.boton-guardar:hover {
+    background-color: #C9A45C;
+    color: #141814;
+    box-shadow: 0 0 15px #C9A45C40;
+}
+
+.boton-guardar:active {
+    transform: scale(0.97);
+}

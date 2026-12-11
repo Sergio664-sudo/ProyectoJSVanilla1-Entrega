@@ -1,6 +1,7 @@
-import { cargarDatosJSON,generarCookieLema,recuperarCookie,pintarCabecera,pintarFooter } from "./auxiliar.js"
-import {crearDato, guardarDatos, readDatos, recuperarDatos } from "./crud.js"
+import { cargarDatosJSON,generarCookieLema,recuperarCookie,pintarCabecera,pintarFooter,crearDialogo,cerrarSession } from "./auxiliar.js"
+import {crearDato, readDatos, recuperarDatos } from "./crud.js"
 import {Rutina} from "../clases/rutinasClase.js"
+import { Usuario } from "../clases/usuariosClase.js"
 
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
@@ -22,21 +23,28 @@ onload=async()=>{
     const LEMA= recuperarCookie("lema")
     //GENERAR LAS REDES PARA EL FOOTER
     const REDES = await cargarDatosJSON("../datos/redes.json")
-        
+    //PINTAR HEADER FOOTER Y EL SELECTOR DE EJERCICIOS    
     document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUARIO,"../htmls/rutinas.html"))
     document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
     document.querySelector("#contenedorSelector").appendChild(creadorRutina())
-    document.querySelector(".boton-crear").addEventListener("click",(event)=>{
+    //AQUI EMPIEZA LA MAGIA EMPEZAMOS A GUARDAR TODOS LOS DATOS PARA QUE SEAN PERSISTENTES
+    document.querySelector("form").addEventListener("submit",(event)=>{
         event.preventDefault()
         let rutinaNueva=crearRutina(USUARIO)
         crearDato("rutinas",localStorage,rutinaNueva)
-        crearDato(`rutinasUsuario${USUARIO.id_usuario}`,localStorage,rutinaNueva)
+        const usuario = new Usuario(USUARIO.id_usuario)
+        usuario.añadirRutina(rutinaNueva)
         crearDato("rutinasUsuario",localStorage,crearRelacionRutinaUsuario(USUARIO,rutinaNueva))
-        console.log(document.querySelector("selector-app"))
         crearRelacionEjerciciosRutina(document.querySelector("selector-app"),rutinaNueva)
+        window.location.href="../htmls/rutinas.html"
     })
-}
 
+    //FUNCION PARA CERRAR SESION
+        document.addEventListener("CerrarSesion",()=>{
+            crearDialogo("¿Desea salir?",cerrarSession)
+        })
+}
+//CREA EL SELECTOR DE EJERCICIOS
 function creadorRutina(){
     const CREARRUTINA = document.createElement("selector-app")
     CREARRUTINA.listaDisponibles=readDatos("ejercicios",localStorage)
@@ -44,6 +52,7 @@ function creadorRutina(){
     CREARRUTINA.parametroIdentificador="id_ejercicio"
     return CREARRUTINA;
 }
+//CREAMOS UNA INSTANCIA DE RUTINA ES LO QUE ACABAMOS DEVOLVIENDO 
 function crearRutina(user){
     const NOMBRERUTINA = document.querySelector("#nombre").value
     const DESCRIPCIONRUTINA = document.querySelector("#descripcion").value
@@ -58,16 +67,15 @@ function crearRutina(user){
     let creador = user.id_usuario
     return new Rutina(id_rutina,NOMBRERUTINA,DESCRIPCIONRUTINA,fechaCreacion,DIASRUTINA,url,creador)
 }
-
+//CREA LAS RELACIONES EN LA BASE DE DATOS ENTRE USUARIO Y RUTINA
 function crearRelacionRutinaUsuario(user,rutina){
     return {"id_usuario": `${user.id_usuario}`,
             "id_rutina":`${rutina.id_rutina}`}
 }
-
+//CREA LAS RELACIONES EN LA BASE DE DATOS ENTRE EJERCICIOS Y RUTINAS
 function crearRelacionEjerciciosRutina(documento,rutina){
     let ejerciciosSeleccionados= documento.listaSeleccionados
     let rutinasEjercicio = JSON.parse(recuperarDatos("ejerciciosRutinas",localStorage))
-    console.log(rutinasEjercicio)
     rutinasEjercicio=rutinasEjercicio.map(rutina=>rutina.id_rutinaEjercicio)
     let id_rutinaEjercicio=Math.max(0, ...rutinasEjercicio)
     let contador = 1;

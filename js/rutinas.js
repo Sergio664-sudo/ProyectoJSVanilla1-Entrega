@@ -1,5 +1,6 @@
 import { cargarDatosJSON,pintarCabecera,pintarFooter,cerrarSession, crearDialogo, generarCookieLema, recuperarCookie  } from "./auxiliar.js"
-import { borrarDato, crearDato, guardarDatos, readDato, readDatos, recuperarDatos } from "./crud.js"
+import { guardarDatos, readDatos, recuperarDatos } from "./crud.js"
+import { Usuario } from "../clases/usuariosClase.js"
 //ARRAY DE OBJETOS PARA PINTAR EL NAVEGADOR DE LA PAGINA ESTA INCRUSTADO EN EL HEADER
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
@@ -100,13 +101,13 @@ function pintarRutinas(rutinas,usuario){
 }
 //DAR DE ALTA FUNCION
 function guardarRutinaLocal(ficha,usuario){
-        if(readDato(`rutinasUsuario${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)) return false;
-        crearDato(`rutinasUsuario${usuario.id_usuario}`,localStorage,ficha)     
+    const USUARIO = new Usuario(usuario.id_usuario)
+    return USUARIO.añadirRutina(ficha)
 }
 //DAR DE BAJA FUNCION
 function eliminarRutinaLocal(ficha,usuario){
-        if(!readDato(`rutinasUsuario${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)) return false;
-        borrarDato(`rutinasUsuario${usuario.id_usuario}`,localStorage,"id_rutina",ficha.id_rutina)       
+    const USUARIO = new Usuario(usuario.id_usuario)
+    return USUARIO.eliminarRutina(ficha.id_rutina)
 }
 //PINTAR AMBAS RUTINAS ALTA Y NO MATRICULADO
 function pintarTodasRutinas(USUARIO,rutinasDelUsuario,rutinasNoDadoDeAlta){
