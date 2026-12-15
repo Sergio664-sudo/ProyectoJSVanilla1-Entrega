@@ -9,17 +9,20 @@ const USUARIO = readDatos("usuario",sessionStorage)
 const PARAMETROS = new URLSearchParams(window.location.search);
 const IDRUTINA = PARAMETROS.get("id");
 //RUTINA A EDITAR
-const RUTINA = readDatos("rutinas",localStorage).find(rutinaBuscada=>rutinaBuscada.id_rutina == IDRUTINA)
+const rutinas = readDatos("rutinas", localStorage) || []
 
+const RUTINA = rutinas.find(
+    rutina => rutina.id_rutina == IDRUTINA
+)
 //REDIRECCIONAMIENTO SI EL USUARIO NO ES EL CREADOR DE LA RUTINA
 if(inicializar(USUARIO,RUTINA)){
-    //NAVEGADOR       
+    //NAVEGADOR
 const NAVEGADOR=[
                 {"texto":"Inicio","url":"../htmls/rutinas.html"},
                 {"texto":"Crear Rutina","url":"../htmls/crearRutina.html"},
                 {"texto":"Rutinas","url":"../htmls/rutinas.html"},
                 {"texto":"Perfil","url":"../htmls/perfil.html"}
-            ] 
+            ]
 const RUTINAEDITAR = new Rutina (RUTINA.id_rutina,RUTINA.nombre,RUTINA.descripcion,RUTINA.fechaCreacion,RUTINA.diasSemana,RUTINA.imagen,RUTINA.creador)
 //REDES
 const REDES = await cargarDatosJSON("../datos/redes.json")
@@ -44,18 +47,17 @@ document.querySelector("header").appendChild(pintarCabecera(LEMA,NAVEGADOR,USUAR
 document.querySelector("footer").appendChild(pintarFooter(LEMA,REDES))
 document.querySelector("main").appendChild(GUARDAR)
 }
-
-
-
-
-
+//CERRAR SESSION
+document.addEventListener("CerrarSesion", () => {
+    crearDialogo("¿Desea salir?", cerrarSession)
+})
 //FUNCIONES
 function pintarSelector(seleccionados,disponibles){
     const SELECTOR = document.createElement("selector-app")
     SELECTOR.listaDisponibles=disponibles
     SELECTOR.listaSeleccionados=seleccionados
     SELECTOR.filtro="nombre"
-    SELECTOR.paratroIdentificador="id_ejercicio"
+    SELECTOR.parametroIdentificador="id_ejercicio"
     return SELECTOR
 }
 
